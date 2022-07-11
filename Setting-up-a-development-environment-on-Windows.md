@@ -23,7 +23,8 @@ Verify it works, create databases:
 `pqsl`  
 `CREATE DATABASE usdr_grants;`  
 `CREATE DATABASE usdr_grants_test;`  
-`exit`
+`exit` (psql)  
+`exit` (sudo -i -u postgres)
 
 `cd <directory to contain your repository>`, e.g, /mnt/c/Users/chris/Documents/Github   
 `git clone https://github.com/usdigitalresponse/usdr-gost.git`   
