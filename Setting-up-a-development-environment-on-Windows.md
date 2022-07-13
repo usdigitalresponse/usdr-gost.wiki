@@ -32,7 +32,7 @@ Make it executable and run it:
 `./bootstrap.sh`  
 
 Add the following to ~/.bashrc:  
-`cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/client # (replace with your path)`  
+`cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/client` # (replace with your path)  
 `export $(cat .env)`  
 `cd ../server`  
 `export $(cat .env)`  
