@@ -26,7 +26,7 @@ Verify it works, create databases:
 `git clone https://github.com/usdigitalresponse/usdr-gost.git`   
 `cd usdr-gost/`  
 
-Create a shell script “bootstrap.sh” _(to be pushed to github when it works)_ containing [this](https://github.com/usdigitalresponse/usdr-gost/wiki/bootstrap-shell-script).   
+Create a shell script “bootstrap.sh” _(to be pushed to github when it works)_ containing [this](https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh).   
  
 Make it executable and run it:  
 `chmod ./bootstrap.sh a+x`  
