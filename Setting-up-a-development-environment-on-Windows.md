@@ -16,8 +16,7 @@ In Ubuntu terminal:
 
 [Install Postgres and start it](https://kontext.tech/article/616/install-postgresql-on-wsl)
 
-Verify it works, create databases:  
-`pqsl`  
+In psql, create databases:  
 `CREATE DATABASE usdr_grants;`  
 `CREATE DATABASE usdr_grants_test;`  
 `exit` (psql)  
