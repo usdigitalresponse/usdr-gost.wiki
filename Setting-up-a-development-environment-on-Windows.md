@@ -14,10 +14,7 @@ In Ubuntu terminal:
 
 `exit` terminal and restart (`wsl`)
 
-Install Postgres and start it _(TODO: figure out how to start server automatically):_  
-`sudo apt install -y postgresql postgresql-contrib postgresql-client`  
-`sudo -i -u postgres`  
-`pg_ctlcluster 12 main start`  
+[Install Postgres and start it](https://kontext.tech/article/616/install-postgresql-on-wsl)
 
 Verify it works, create databases:  
 `pqsl`  
