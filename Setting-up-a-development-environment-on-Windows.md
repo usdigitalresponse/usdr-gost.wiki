@@ -30,7 +30,7 @@ Create a shell script “bootstrap.sh” _(to be pushed to USDR github when it w
  
 Make it executable and run it:  
 `chmod ./bootstrap.sh a+x`  
-`./bootstrap.sh`  
+`time ./bootstrap.sh`  
 
 Add the following to ~/.bashrc:  
 `cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/client` # (replace with your path)  
