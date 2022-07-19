@@ -14,7 +14,7 @@ In Ubuntu terminal:
 
 `exit` terminal and restart (`wsl`)
 
-[Install Postgres and start it](https://kontext.tech/article/616/install-postgresql-on-wsl)
+[Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 
 In psql, create databases:  
 `CREATE DATABASE usdr_grants;`  
