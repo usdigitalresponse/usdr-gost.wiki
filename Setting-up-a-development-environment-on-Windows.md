@@ -16,7 +16,8 @@ In Ubuntu terminal:
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 
-In psql, create databases:  
+In psql, create databases:
+`sudo -u postgres psql`  
 `CREATE DATABASE usdr_grants;`  
 `CREATE DATABASE usdr_grants_test;`  
 `exit` (psql)  
