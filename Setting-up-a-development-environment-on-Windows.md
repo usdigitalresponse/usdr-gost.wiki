@@ -32,6 +32,8 @@ Make it executable and run it:
 `chmod ./bootstrap.sh a+x`  
 `time ./bootstrap.sh`  
 
+Took `real    14m49.897s` on my system.
+
 Add the following to ~/.bashrc:  
 `cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/client` # (replace with your path)  
 `export $(cat .env)`  
