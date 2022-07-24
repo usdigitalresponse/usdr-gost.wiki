@@ -16,6 +16,8 @@ In Ubuntu terminal:
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 
+In `/etc/postgresql/`_NN_`/main/pg_hba.conf`, set the IPv4 and IPv6 'METHOD' to 'trust'. 
+
 In psql, create databases:  
 `sudo -u postgres psql`  
 `CREATE DATABASE usdr_grants;`  
