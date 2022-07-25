@@ -15,8 +15,9 @@ In Ubuntu terminal:
 `exit` terminal and restart (`wsl`)
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
-
-In `/etc/postgresql/`_NN_`/main/pg_hba.conf`, set the IPv4 and IPv6 'METHOD' to 'trust'.   
+* Execute commands up to and including `sudo service...`
+* Modify `postgresql.conf` as described
+* In `/etc/postgresql/`_NN_`/main/pg_hba.conf`, set the IPv4 and IPv6 'METHOD' to 'trust'. 
 
 ![image](https://user-images.githubusercontent.com/3921494/180821983-c0f35a6e-fd1a-496a-8189-1010620b0ac3.png)
 
