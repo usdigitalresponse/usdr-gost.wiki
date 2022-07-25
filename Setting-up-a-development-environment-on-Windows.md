@@ -16,7 +16,9 @@ In Ubuntu terminal:
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 
-In `/etc/postgresql/`_NN_`/main/pg_hba.conf`, set the IPv4 and IPv6 'METHOD' to 'trust'. 
+In `/etc/postgresql/`_NN_`/main/pg_hba.conf`, set the IPv4 and IPv6 'METHOD' to 'trust'.   
+
+![image](https://user-images.githubusercontent.com/3921494/180821983-c0f35a6e-fd1a-496a-8189-1010620b0ac3.png)
 
 In psql, create databases:  
 `sudo -u postgres psql`  
@@ -34,7 +36,7 @@ Make it executable and run it:
 `chmod ./bootstrap.sh a+x`  
 `time ./bootstrap.sh`  
 
-Took `real    14m49.897s` on my system.
+(Took `real    14m49.897s` on my system.)
 
 Add the following to ~/.bashrc:  
 `cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/client` # (replace with your path)  
@@ -48,6 +50,6 @@ Add the following to ~/.bashrc:
 Last verified on:
 * Windows 10 Pro, Version 21H1 (OS Build 19043.1766) 
 * Ubuntu : Linux 2018-ck-nuc 4.19.128-microsoft-standard #1 SMP Tue Jun 23 12:58:10 UTC 2020 x86_64 x86_64 x86_64 GNU/Linux
-* Postgres 12
+* Postgres 14
 
 
