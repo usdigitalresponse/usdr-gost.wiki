@@ -47,10 +47,6 @@ Add the following to ~/.bashrc:
 
 `exit` terminal and restart (`wsl`)
 
-***
-Last verified on:
-* Windows 10 Pro, Version 21H1 (OS Build 19043.1766) 
-* Ubuntu : Linux 2018-ck-nuc 4.19.128-microsoft-standard #1 SMP Tue Jun 23 12:58:10 UTC 2020 x86_64 x86_64 x86_64 GNU/Linux
-* Postgres 14
-
+To turn off the scraper in the server, change this line in the `server/.env` file:  
+`ENABLE_GRANTS_SCRAPER=true`
 
