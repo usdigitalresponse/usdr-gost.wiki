@@ -45,8 +45,8 @@ Add the following to ~/.bashrc:
 `cd ../server`  
 `export $(cat .env)`  
 
-`exit` terminal and restart (`wsl`)
-
 To turn off the scraper in the server, change this line in the `server/.env` file:  
 `ENABLE_GRANTS_SCRAPER=true`
+
+`exit` terminal and restart (`wsl`)
 
