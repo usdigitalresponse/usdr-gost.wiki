@@ -1,4 +1,5 @@
 Requires: [git command line](https://git-scm.com/downloads)
+Takes: A few hours (or more if you have to debug and fix anything)
 
 Create a Windows Subsystem for Linux instance of Ubuntu:
 * Microsoft Store App
