@@ -8,7 +8,7 @@ Create a Windows Subsystem for Linux instance of Ubuntu:
 * Run Powershell as Administrator
 * Create instance (should bring up Ubuntu terminal)
 
-`wsl –install -d Ubuntu`
+`wsl –-install -d Ubuntu`
 
 In Ubuntu terminal:  
 `sudo apt update`  
