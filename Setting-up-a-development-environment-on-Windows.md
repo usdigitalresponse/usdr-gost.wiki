@@ -1,4 +1,3 @@
-# In progress...
 Requires: [git command line](https://git-scm.com/downloads)
 
 Create a Windows Subsystem for Linux instance of Ubuntu:
