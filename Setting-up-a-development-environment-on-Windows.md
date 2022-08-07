@@ -39,6 +39,8 @@ Make it executable and run it:
 
 (Took `real    14m49.897s` on my system.)
 
+Edit .env file(s) as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).
+
 Add the following to ~/.bashrc:  
 `cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/client` # (replace with your path)  
 `export $(cat .env)`  
