@@ -51,4 +51,10 @@ To turn off the scraper in the server, change this line in the `server/.env` fil
 `ENABLE_GRANTS_SCRAPER=true`
 
 `exit` terminal and restart (`wsl`)
+  
+Run the yarn setup commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
+Run the backend and client servers using the yarn commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
+For the `server`, wait for the `App running on part 3000!` message.  
+For the `client` server in `./packages/client`, wait for the `App running at:` messages.
+
 
