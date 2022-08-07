@@ -4,6 +4,7 @@ Requires: [git command line](https://git-scm.com/downloads)
 Create a Windows Subsystem for Linux instance of Ubuntu:
 * Microsoft Store App
 ![image](https://user-images.githubusercontent.com/3921494/183301310-c5f0fb22-cd4d-4ffb-9b37-f0079d2e2fd9.png)
+* [Enable WSL](https://answers.microsoft.com/en-us/insider/forum/all/how-to-enable-the-windows-subsystem-for-linux/16e8f2e8-4a6a-4325-a89a-fd28c7841775)
 * [Install WSL | Microsoft Docs](https://docs.microsoft.com/en-us/windows/wsl/install)
 * Run Powershell as Administrator
 * Create instance (should bring up Ubuntu terminal)
