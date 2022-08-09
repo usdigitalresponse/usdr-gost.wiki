@@ -1,3 +1,5 @@
+**Got as far as getting the servers to run, but got blocked when couldn't setup GMail, so couldn't log into the local server.**
+  
 Requires: [git command line](https://git-scm.com/downloads)  
 Takes: A few hours (or more if you have to debug and fix anything)
 
