@@ -1,4 +1,4 @@
-Command lines were run in PowersShell (as admin? double-check).  
+Command lines were run in PowersShell as administrator.  
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 - Install NodeJS : [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
     - Take all defaults
@@ -8,4 +8,7 @@ Command lines were run in PowersShell (as admin? double-check).
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 - `cd usdr-gost`
+- `nvm install v14.19.0`
+- `nvm use v14.19.0`
+    - Fails with `exit status 145: The directory is not empty.`
 - 
