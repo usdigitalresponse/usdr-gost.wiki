@@ -1,0 +1,4 @@
+- Install NodeJS : [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
+- Install Postgres
+    - [https://www.postgresql.org/download/windows/](https://www.postgresql.org/download/windows/)
+    - *more steps to come*
