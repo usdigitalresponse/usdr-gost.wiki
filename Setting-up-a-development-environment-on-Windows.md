@@ -1,4 +1,8 @@
+Command lines are run in Powershell  
+*Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 - Install NodeJS : [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 - Install Postgres
     - [https://www.postgresql.org/download/windows/](https://www.postgresql.org/download/windows/)
-    - *more steps to come*
+        - Take all defaults, create your superuser password
+- `cd parent-directory-of-repository*`
+- `git clone https://github.com/usdigitalresponse/usdr-gost.git`
