@@ -7,3 +7,5 @@ Command lines were run in PowersShell (as admin? double-check).
     - Create your superuser password
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
+- `cd usdr-gost`
+- 
