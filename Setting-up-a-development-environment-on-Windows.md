@@ -1,4 +1,4 @@
-Command lines are run in Powershell  
+Command lines were run in PowersShell (as admin? double-check).  
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 - Install NodeJS : [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 - Install Postgres
