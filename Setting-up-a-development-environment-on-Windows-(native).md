@@ -1,5 +1,8 @@
 Command lines were run in PowersShell as administrator.  
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
+- `cd *parent-directory-of-repository*`
+- `git clone https://github.com/usdigitalresponse/usdr-gost.git`
+- `cd usdr-gost`
 - Remove any existing nvm and node installations.
 - Install nvm
     - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
@@ -9,9 +12,6 @@ Command lines were run in PowersShell as administrator.
     - Take all defaults
     - Create your "postgres" user password
     - Didn't launch Stackbuilder
-- `cd *parent-directory-of-repository*`
-- `git clone https://github.com/usdigitalresponse/usdr-gost.git`
-- `cd usdr-gost`
 - `npm i yarn@^1.22.4 -g`
 - `yarn run setup`
     - Fails with `gyp ERR! UNCAUGHT EXCEPTION`
