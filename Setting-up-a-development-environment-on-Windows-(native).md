@@ -25,4 +25,4 @@ Set up repository
 - `nvm use v14.19.0`
 - `npm i yarn@^1.22.4 -g`
 - `yarn run setup`
-- **How to deal with .env files?**
+- Create .env.bat files from client & server .env.example files.
