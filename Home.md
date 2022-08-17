@@ -1,1 +1,1 @@
-[Setting up a development environment on Windows](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-Windows)
+[Setting up a development environment on Windows (Native)](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-Windows-Native)[Setting up a development environment on Windows (WSL)](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-Windows)
