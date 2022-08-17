@@ -3,8 +3,8 @@ Command lines were run in PowersShell as administrator.
 - Remove any existing nvm and node installations.
 - Install nvm
     - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
-- Install NodeJS : [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
-    - Take all defaults
+- `nvm install v14.19.0`
+- `nvm use v14.19.0`
 - Install [Postgres](https://www.postgresql.org/download/windows/)
     - Take all defaults
     - Create your "postgres" user password
@@ -12,11 +12,6 @@ Command lines were run in PowersShell as administrator.
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 - `cd usdr-gost`
-- Install nvm
-    - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
-- `nvm install v14.19.0`
-- `nvm use v14.19.0`
-    - Fails with `exit status 145: The directory is not empty.`
 - `npm i yarn@^1.22.4 -g`
 - `yarn run setup`
     - Fails with `gyp ERR! UNCAUGHT EXCEPTION`
