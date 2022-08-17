@@ -5,7 +5,7 @@
 Install [Postgres](https://www.postgresql.org/download/windows/)  
 - Take all defaults
 - Create your "postgres" user password *using just letter and number characters*
-- Didn't launch Stackbuilder
+- Don't launch Stackbuilder
 - `psql -h localhost -p 5432 -U postgres`
     - `CREATE DATABASE usdr_grants;`
     - `CREATE DATABASE usdr_grants_test;`
