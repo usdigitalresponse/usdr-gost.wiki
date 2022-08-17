@@ -1,3 +1,4 @@
+**Not working yet.**
 Command lines were run in PowersShell as administrator.  
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 - `cd *parent-directory-of-repository*`
