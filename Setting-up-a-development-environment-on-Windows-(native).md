@@ -20,6 +20,7 @@ Set up repository (Powershell as yourself)
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 - `cd usdr-gost`
+Powershell as Administrator  
 - `nvm install v14.19.0`
 - `nvm use v14.19.0`
 - `npm i yarn@^1.22.4 -g`
