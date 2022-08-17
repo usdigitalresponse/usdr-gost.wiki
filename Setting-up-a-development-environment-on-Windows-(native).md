@@ -9,6 +9,8 @@ Command lines were run in PowersShell as administrator.
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 - `cd usdr-gost`
+- Install nvm
+    - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
 - `nvm install v14.19.0`
 - `nvm use v14.19.0`
     - Fails with `exit status 145: The directory is not empty.`
