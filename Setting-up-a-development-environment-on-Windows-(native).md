@@ -13,9 +13,11 @@ Install [Postgres](https://www.postgresql.org/download/windows/)
     - `exit`
 
 Install nvm and node  
-- Remove any existing nvm and node installations.
+- Remove any existing nvm and node installations, caches, etc. (see link below)
 - Install nvm
     - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
+
+Set up repository  
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 - `cd usdr-gost`
