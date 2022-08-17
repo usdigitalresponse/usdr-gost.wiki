@@ -4,7 +4,7 @@ Command lines were run in PowersShell as administrator.
     - Take all defaults
 - Install [Postgres](https://www.postgresql.org/download/windows/)
     - Take all defaults
-    - Create your postgres user password
+    - Create your "postgres" user password
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 - `cd usdr-gost`
