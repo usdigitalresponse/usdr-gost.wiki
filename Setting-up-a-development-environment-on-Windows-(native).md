@@ -5,6 +5,7 @@ Command lines were run in PowersShell as administrator.
 - Install [Postgres](https://www.postgresql.org/download/windows/)
     - Take all defaults
     - Create your "postgres" user password
+    - Didn't launch Stackbuilder
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 - `cd usdr-gost`
