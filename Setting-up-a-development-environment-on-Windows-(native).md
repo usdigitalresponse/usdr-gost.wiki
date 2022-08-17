@@ -1,6 +1,9 @@
 # Not working yet.  
 
-Command lines were run in PowerShell as administrator.  
+Most command lines were run in PowerShell as administrator.  
+- Exceptions?
+     - `git clone...`  
+
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 
 Install [Postgres](https://www.postgresql.org/download/windows/)  
