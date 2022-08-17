@@ -1,5 +1,8 @@
 Command lines were run in PowersShell as administrator.  
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
+- Remove any existing nvm and node installations.
+- Install nvm
+    - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
 - Install NodeJS : [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
     - Take all defaults
 - Install [Postgres](https://www.postgresql.org/download/windows/)
