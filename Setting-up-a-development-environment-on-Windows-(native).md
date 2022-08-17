@@ -1,6 +1,6 @@
-**Not working yet.**  
+# Not working yet.  
 
-Command lines were run in PowersShell as administrator.  
+Command lines were run in PowerShell as administrator.  
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
