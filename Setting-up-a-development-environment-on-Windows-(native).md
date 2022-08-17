@@ -29,3 +29,5 @@ Set up repository
 - `cd packages\server`
 - Modify the packages\server\knexfile.js as described [here](https://stackoverflow.com/questions/43300661/is-there-any-alternative-to-putting-the-password-in-the-knexfile), EXCEPT that you must put your actual password instead of the Javascript variable. Don't commit/push this file!
 - `yarn db:migrate`
+- `yarn db:seed`
+- `yarn start:server` **FAIL**
