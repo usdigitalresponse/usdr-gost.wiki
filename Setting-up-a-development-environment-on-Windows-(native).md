@@ -1,7 +1,6 @@
 # Not working yet.  
 
-Most command lines were run in PowerShell as administrator.  
-- Exceptions?
+Most command lines were run in PowerShell as administrator, except?
      - `git clone...`  
 
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
