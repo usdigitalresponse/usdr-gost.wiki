@@ -1,8 +1,5 @@
 # Not working yet.  
 
-Most command lines were run in PowerShell as administrator, except?
-     - `git clone...`  
-
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 
 Install [Postgres](https://www.postgresql.org/download/windows/)  
@@ -14,12 +11,12 @@ Install [Postgres](https://www.postgresql.org/download/windows/)
     - `CREATE DATABASE usdr_grants_test;`
     - `exit`
 
-Install nvm and node  
+Install nvm and node (PowerShell as Adminstrator)  
 - Remove any existing nvm and node installations, caches, etc. (see link below)
 - Install nvm
     - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
 
-Set up repository  
+Set up repository (Powershell as yourself)  
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 - `cd usdr-gost`
