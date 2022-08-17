@@ -26,3 +26,5 @@ Set up repository
 - `npm i yarn@^1.22.4 -g`
 - `yarn run setup`
 - Create .env.bat files from client & server .env.example files.
+- `cd packages\server`
+- `yarn db:migrate`
