@@ -2,6 +2,10 @@
 
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 
+Set up repository (Powershell as yourself, e.g., non-Administrator)  
+- `cd *parent-directory-of-repository*`
+- `git clone https://github.com/usdigitalresponse/usdr-gost.git`
+
 Install [Postgres](https://www.postgresql.org/download/windows/)  
 - Take all defaults
 - Create your "postgres" user password *using just letter and number characters*
@@ -15,19 +19,18 @@ Install nvm and node (PowerShell as Adminstrator)
 - Remove any existing nvm and node installations, caches, etc. (see link below)
 - Install nvm
     - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
-
-Set up repository (Powershell as yourself)  
-- `cd *parent-directory-of-repository*`
-- `git clone https://github.com/usdigitalresponse/usdr-gost.git`
-- `cd usdr-gost`  
-Powershell as Administrator    
+- `cd cd *parent-directory-of-repository*\usdr-gost`    
 - `nvm install v14.19.0`
 - `nvm use v14.19.0`
 - `npm i yarn@^1.22.4 -g`
+
+Configure repository (PowerShell as yourself)    
 - `yarn run setup`
 - Create .env.bat files from client & server .env.example files.
-- `cd packages\server`
 - Modify the packages\server\knexfile.js as described [here](https://stackoverflow.com/questions/43300661/is-there-any-alternative-to-putting-the-password-in-the-knexfile), EXCEPT that you must put your actual password instead of the Javascript variable. Don't commit/push this file!
-- `yarn db:migrate` **FAIL**
+- `yarn db:migrate`
 - `yarn db:seed`
-- `yarn start`  
+
+Run servers (PowerShell as yourself)  
+- `yarn server:start`
+- `yarn client:start`
