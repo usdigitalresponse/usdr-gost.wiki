@@ -10,6 +10,7 @@ Install [Postgres](https://www.postgresql.org/download/windows/)
 - Take all defaults
 - Create your "postgres" user password *using just letter and number characters*
 - Don't launch Stackbuilder
+- Powershell as yourself
 - `psql -h localhost -p 5432 -U postgres`
     - `CREATE DATABASE usdr_grants;`
     - `CREATE DATABASE usdr_grants_test;`
@@ -19,14 +20,17 @@ Install nvm and node (PowerShell as Adminstrator)
 - Remove any existing nvm and node installations, caches, etc. (see link below)
 - Install nvm
     - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
-- `cd cd *parent-directory-of-repository*\usdr-gost`    
+- `cd *parent-directory-of-repository*\usdr-gost`    
 - `nvm install v14.19.0`
 - `nvm use v14.19.0`
 - `npm i yarn@^1.22.4 -g`
 
 Configure repository (PowerShell as yourself)    
+- `cd *parent-directory-of-repository*\usdr-gost`    
 - `yarn run setup`
 - Create .env.bat files from client & server .env.example files.
+    - [Example client file](https://github.com/usdigitalresponse/usdr-gost/wiki/client-.env.bat)
+    - [Example server file](https://github.com/usdigitalresponse/usdr-gost/wiki/Server-.env.bat)
 - Modify the packages\server\knexfile.js as described [here](https://stackoverflow.com/questions/43300661/is-there-any-alternative-to-putting-the-password-in-the-knexfile), EXCEPT that you must put your actual password instead of the Javascript variable. Don't commit/push this file!
 - `yarn db:migrate`
 - `yarn db:seed`
