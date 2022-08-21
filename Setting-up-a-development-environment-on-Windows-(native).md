@@ -31,7 +31,7 @@ Configure repository (PowerShell as yourself)
 - Create .env.bat files from client & server .env.example files.
     - [Example client file](https://github.com/usdigitalresponse/usdr-gost/wiki/client-.env.bat)
     - [Example server file](https://github.com/usdigitalresponse/usdr-gost/wiki/Server-.env.bat)
-- Modify the packages\server\knexfile.js as described [here](https://stackoverflow.com/questions/43300661/is-there-any-alternative-to-putting-the-password-in-the-knexfile), EXCEPT that you must put your actual password instead of the Javascript variable. Don't commit/push this file!
+- Modify `packages\server\knexfile.js` as described [here](https://stackoverflow.com/questions/43300661/is-there-any-alternative-to-putting-the-password-in-the-knexfile), EXCEPT that you must put your actual password instead of the Javascript variable. Don't commit/push this file!
 - `yarn db:migrate`
 - `yarn db:seed`
 
