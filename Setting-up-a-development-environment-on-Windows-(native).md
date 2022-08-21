@@ -31,6 +31,8 @@ Configure repository (PowerShell as yourself)
 - `yarn db:migrate`
 - `yarn db:seed`
 
-Run servers (PowerShell as yourself)  
-- `yarn server:start`
+Run backend server (PowerShell as yourself)  
+- `yarn start:server`
+
+Run frontend server (another PowerShell session as yourself)    
 - `yarn client:start`
