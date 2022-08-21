@@ -33,6 +33,8 @@ Configure repository (PowerShell as yourself)
 
 Run backend server (PowerShell as yourself)  
 - `yarn start:server`
+- Wait for `App running on port 3000!`
 
 Run frontend server (another PowerShell session as yourself)    
-- `yarn client:start`
+- `yarn client:start` **FAIL**  
+- Wait for ``
