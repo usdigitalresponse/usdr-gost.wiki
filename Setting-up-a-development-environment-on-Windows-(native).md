@@ -37,4 +37,4 @@ Run backend server (PowerShell as yourself)
 
 Run frontend server (another PowerShell session as yourself)    
 - `yarn client:start` **FAIL**  
-- Wait for ``
+- Wait for `... to come...`
