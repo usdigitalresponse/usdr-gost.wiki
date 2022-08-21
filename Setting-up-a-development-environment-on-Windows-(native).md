@@ -2,7 +2,7 @@
 
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 
-Set up repository (Powershell as yourself, e.g., non-Administrator)  
+Clone repository (Powershell as yourself, e.g., non-Administrator)  
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 
