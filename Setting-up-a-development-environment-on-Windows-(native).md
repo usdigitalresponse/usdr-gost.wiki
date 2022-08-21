@@ -40,7 +40,7 @@ Verify backend server runs (PowerShell as yourself)
 - Wait for `App running on port 3000!`
 
 Verify frontend server runs (another PowerShell session as yourself)    
-- `yarn client:start` **FAIL**  
+- `yarn client:start` _**FAIL**_  
 - Wait for `... to come...`
 
-**TODO** Set up email server
+_**TODO**_ Set up email server
