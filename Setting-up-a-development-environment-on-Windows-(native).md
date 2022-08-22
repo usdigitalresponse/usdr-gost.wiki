@@ -5,6 +5,7 @@
 Clone repository (Powershell as yourself, e.g., non-Administrator)  
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
+- Use a PowerShell as non-Admin for git command line in the future.
 
 Install [Postgres](https://www.postgresql.org/download/windows/)  
 - Take all defaults
