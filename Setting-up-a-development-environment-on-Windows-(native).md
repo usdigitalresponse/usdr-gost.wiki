@@ -37,10 +37,6 @@ Configure repository (PowerShell as yourself)
 - `yarn db:migrate`
 - `yarn db:seed`
 
-Verify backend server runs (PowerShell as yourself)  
-- `yarn start:server`
-- Wait for `App running on port 3000!`
-
 Verify frontend server runs (another PowerShell session as yourself)    
 - `.\packages\client\.env.ps1`
 - `yarn client:start`  
@@ -48,8 +44,12 @@ Verify frontend server runs (another PowerShell session as yourself)
     - `App running at:`
     - `- Local:   http://localhost:8080/`
 
+Verify backend server runs (PowerShell as yourself)  
+- `yarn start:server`
+- Wait for `App running on port 3000!`
+
 Verify connection to local frontend server
-- In browser: `http://localhost:8080/`  _**FAIL**_
+- In browser: `http://localhost:8080/`
 
 Set up connection to email server  
 _**TODO**_  
