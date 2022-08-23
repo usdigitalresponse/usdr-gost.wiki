@@ -33,6 +33,7 @@ Configure repository (PowerShell as yourself ???)
 - Create .env.bat files from client & server .env.example files (e.g., `packages\server\.env.example`).
     - [Example client file](https://github.com/usdigitalresponse/usdr-gost/wiki/client-.env.bat)
     - [Example server file](https://github.com/usdigitalresponse/usdr-gost/wiki/Server-.env.bat)
+- `.\packages\server\.env.bat`
 - `yarn db:migrate`
 - `yarn db:seed`
 
@@ -41,6 +42,7 @@ Verify backend server runs (PowerShell as yourself ???)
 - Wait for `App running on port 3000!`
 
 Verify frontend server runs (another PowerShell session as yourself ???)    
+- `.\packages\client\.env.bat`
 - `yarn client:start` _**FAIL**_  
 - Wait for `... to come...`
 
