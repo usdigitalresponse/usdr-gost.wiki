@@ -30,10 +30,10 @@ Install nvm and node (PowerShell as Adminstrator)
 Configure repository (PowerShell as yourself ???)    
 - `cd *parent-directory-of-repository*\usdr-gost`    
 - `yarn run setup`
-- Create .env.bat files from client & server .env.example files (e.g., `packages\server\.env.example`).
+- Create .env.ps1 files from client & server .env.example files (e.g., `packages\server\.env.example`).
     - [Example client file](https://github.com/usdigitalresponse/usdr-gost/wiki/client-.env.bat)
     - [Example server file](https://github.com/usdigitalresponse/usdr-gost/wiki/Server-.env.bat)
-- `.\packages\server\.env.bat`
+- `.\packages\server\.env.ps1`
 - `yarn db:migrate`
 - `yarn db:seed`
 
@@ -42,7 +42,7 @@ Verify backend server runs (PowerShell as yourself ???)
 - Wait for `App running on port 3000!`
 
 Verify frontend server runs (another PowerShell session as yourself ???)    
-- `.\packages\client\.env.bat`
+- `.\packages\client\.env.ps1`
 - `yarn client:start` _**FAIL**_  
 - Wait for `... to come...`
 
