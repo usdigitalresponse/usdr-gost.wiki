@@ -43,8 +43,10 @@ Verify backend server runs (PowerShell as yourself)
 
 Verify frontend server runs (another PowerShell session as yourself)    
 - `.\packages\client\.env.ps1`
-- `yarn client:start` _**FAIL**_  
-- Wait for `... to come...`
+- `yarn client:start`  
+- Wait for  
+    - `App running at:`
+    - `- Local:   http://localhost:8080/`
 
 Verify connection to local frontend server
 - In browser: `http://localhost:8080/`  _**FAIL**_
