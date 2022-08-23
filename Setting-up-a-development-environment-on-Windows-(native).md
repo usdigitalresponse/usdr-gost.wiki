@@ -46,5 +46,8 @@ Verify frontend server runs (another PowerShell session as yourself)
 - `yarn client:start` _**FAIL**_  
 - Wait for `... to come...`
 
+Verify connection to local frontend server
+- In browser: `http://localhost:8080/`  _**FAIL**_
+
 Set up connection to email server  
 _**TODO**_  
