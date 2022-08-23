@@ -1,16 +1,16 @@
-set POSTGRES_URL=postgresql://postgres:_**password-here**_@localhost:5432/usdr_grants  
-set POSTGRES_TEST_URL=postgresql://postgres:_**password-here**_@localhost:5432/usdr_grants_test
+$Env:POSTGRES_URL="postgresql://postgres:_**PASSWORD_HERE**_@localhost:5432/usdr_grants"
+$Env:POSTGRES_TEST_URL="postgresql://postgres:_**PASSWORD_HERE**_@localhost:5432/usdr_grants_test"
 
-set COOKIE_SECRET=itsasecretsecretsecret                                
+$Env:COOKIE_SECRET="itsasecretsecretsecret"
 
-set API_DOMAIN=http://localhost:3000                                
-set WEBSITE_DOMAIN=http://localhost:8000                                
+$Env:API_DOMAIN="http://localhost:3000"
+$Env:WEBSITE_DOMAIN="http://localhost:8000"
 
-set STATE_NAME=Nevada                               
+$Env:STATE_NAME="Nevada"
 
-set ENABLE_GRANTS_SCRAPER=true                              
-set GRANTS_SCRAPER_DATE_RANGE=7                             
-set GRANTS_SCRAPER_DELAY=1000                               
-set NODE_OPTIONS=--max_old_space_size=4076                              
-set NODE_ENV=development                                
-set TEST_EMAIL_RECIPIENT=""
+$Env:ENABLE_GRANTS_SCRAPER="true"
+$Env:GRANTS_SCRAPER_DATE_RANGE="7"
+$Env:GRANTS_SCRAPER_DELAY="1000"
+$Env:NODE_OPTIONS="--max_old_space_size=4076"
+$Env:NODE_ENV="development"
+$Env:TEST_EMAIL_RECIPIENT=""
