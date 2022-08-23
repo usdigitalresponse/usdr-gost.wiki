@@ -1,0 +1,1 @@
+$Env:VUE_APP_GRANTS_API_URL="http://localhost:3000"
