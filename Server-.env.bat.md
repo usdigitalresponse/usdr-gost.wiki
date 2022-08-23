@@ -1,6 +1,5 @@
-set POSTGRES_URL=postgresql://localhost:5432/usdr_grants  
-set POSTGRES_TEST_URL=postgresql://localhost:5432/usdr_grants_test
-
+set POSTGRES_URL=postgresql://postgres:_**password-here**_@localhost:5432/usdr_grants  
+set POSTGRES_TEST_URL=postgresql://postgres:_**password-here**_@localhost:5432/usdr_grants_test
 
 set COOKIE_SECRET=itsasecretsecretsecret                                
 
