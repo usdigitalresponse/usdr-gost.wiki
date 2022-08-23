@@ -20,7 +20,7 @@ Install [Postgres](https://www.postgresql.org/download/windows/)
 Install nvm and node (PowerShell as Adminstrator)  
 - Install nvm
     - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
-    - Remove any existing nvm and node installations, caches, etc. (see link below)
+    - Remove any existing nvm and node installations, caches, etc., as described.
 - `cd *parent-directory-of-repository*\usdr-gost`    
 - `nvm install v14.19.0`
 - `nvm use v14.19.0`
