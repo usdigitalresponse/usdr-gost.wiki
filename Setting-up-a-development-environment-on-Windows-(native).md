@@ -46,4 +46,5 @@ Verify frontend server runs (another PowerShell session as yourself)
 - `yarn client:start` _**FAIL**_  
 - Wait for `... to come...`
 
-_**TODO**_ Set up connection to email server
+Set up connection to email server  
+_**TODO**_  
