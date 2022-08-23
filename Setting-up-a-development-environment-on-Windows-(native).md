@@ -18,9 +18,9 @@ Install [Postgres](https://www.postgresql.org/download/windows/)
     - `exit`
 
 Install nvm and node (PowerShell as Adminstrator)  
-- Remove any existing nvm and node installations, caches, etc. (see link below)
 - Install nvm
     - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
+    - Remove any existing nvm and node installations, caches, etc. (see link below)
 - `cd *parent-directory-of-repository*\usdr-gost`    
 - `nvm install v14.19.0`
 - `nvm use v14.19.0`
@@ -44,4 +44,4 @@ Verify frontend server runs (another PowerShell session as yourself ???)
 - `yarn client:start` _**FAIL**_  
 - Wait for `... to come...`
 
-_**TODO**_ Set up email server
+_**TODO**_ Set up connection to email server
