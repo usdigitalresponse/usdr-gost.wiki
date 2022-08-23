@@ -27,7 +27,7 @@ Install nvm and node (PowerShell as Adminstrator)
 - `nvm use v14.19.0`
 - `npm i yarn@^1.22.4 -g`
 
-Configure repository (PowerShell as yourself ???)    
+Configure repository (PowerShell as yourself)    
 - `cd *parent-directory-of-repository*\usdr-gost`    
 - `yarn run setup`
 - Create .env.ps1 files from client & server .env.example files (e.g., `packages\server\.env.example`).
@@ -37,11 +37,11 @@ Configure repository (PowerShell as yourself ???)
 - `yarn db:migrate`
 - `yarn db:seed`
 
-Verify backend server runs (PowerShell as yourself ???)  
+Verify backend server runs (PowerShell as yourself)  
 - `yarn start:server`
 - Wait for `App running on port 3000!`
 
-Verify frontend server runs (another PowerShell session as yourself ???)    
+Verify frontend server runs (another PowerShell session as yourself)    
 - `.\packages\client\.env.ps1`
 - `yarn client:start` _**FAIL**_  
 - Wait for `... to come...`
