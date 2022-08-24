@@ -58,6 +58,7 @@ Set up connection to email server
 
 Add yourself as a user
 - `psql -h localhost -p 5432 -U postgres`
+    - `\c usdr_grants;`
     - `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here’ , 'your name here', 1, 0, 1);`
     - `exit`
 
