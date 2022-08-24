@@ -1,7 +1,9 @@
 # Not working yet.  
 
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
-*This will take a few hours (or days if you hit errors)*  
+*This will take a few hours (or days if you hit errors)* 
+
+*Requires:* git command line 
 
 Clone repository (Powershell as yourself, e.g., non-Administrator)  
 - `cd *parent-directory-of-repository*`
