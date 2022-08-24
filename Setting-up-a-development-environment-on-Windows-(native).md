@@ -57,4 +57,8 @@ Set up connection to email server
 - Restart backend server after editing and running server .env.ps1
 
 Add yourself as a user
-- _**TODO**_ 
+- `psql -h localhost -p 5432 -U postgres`
+    - `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here’ , 'your name here', 1, 0, 1);`
+    - `exit`
+
+_**FAIL**_ Login to local client _**FAIL**_
