@@ -54,7 +54,7 @@ Verify connection to local frontend server
 Set up connection to email server  
 - Follow instructions for "Setup Gmail" in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)
 - You may want to set up a new Gmail account
-- Restart backend server after editing server .env.ps1
+- Restart backend server after editing and running server .env.ps1
 
 Add yourself as a user
 - _**TODO**_ 
