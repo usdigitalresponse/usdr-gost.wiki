@@ -1,6 +1,5 @@
 # Not working yet.  
 
-*Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
 *This will take a few hours (or days if you hit errors)* 
 
 *Requires:* git command line 
@@ -64,3 +63,5 @@ Add yourself as a user
     - `exit`
 
 _**FAIL**_ Login to local client _**FAIL**_
+
+*Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
