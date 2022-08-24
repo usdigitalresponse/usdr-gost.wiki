@@ -62,6 +62,7 @@ Add yourself as a user
     - `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here’ , 'your name here', 1, 0, 1);`
     - `exit`
 
-_**FAIL**_ Login to local client _**FAIL**_
+Login to local client
+- You should get an email, but will have to change the port in the link provided to 8080.
 
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
