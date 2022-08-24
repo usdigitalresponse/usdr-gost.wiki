@@ -1,7 +1,6 @@
 # Not working yet.  
 
-*This will take a few hours (or days if you hit errors)* 
-
+*This will take a few hours (or days if you hit errors)*  
 *Requires:* git command line 
 
 Clone repository (Powershell as yourself, e.g., non-Administrator)  
