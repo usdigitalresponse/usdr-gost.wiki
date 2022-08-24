@@ -1,5 +1,3 @@
-# Not working yet.  
-
 *This will take a few hours (or days if you hit errors)*  
 *Requires:* git command line 
 
