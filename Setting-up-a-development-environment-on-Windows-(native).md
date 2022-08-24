@@ -52,4 +52,9 @@ Verify connection to local frontend server
 - In browser: `http://localhost:8080/`
 
 Set up connection to email server  
-_**TODO**_  
+- Follow instructions for "Setup Gmail" in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)
+- You may want to set up a new Gmail account
+- Restart backend server after editing server .env.ps1
+
+Add yourself as a user
+- _**TODO**_ 
