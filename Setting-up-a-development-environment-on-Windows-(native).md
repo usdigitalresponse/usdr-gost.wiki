@@ -20,9 +20,11 @@ Install nvm and node (PowerShell as Adminstrator)
 - Install nvm
     - https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows
     - Remove any existing nvm and node installations, caches, etc., as described.
-- `cd *parent-directory-of-repository*\usdr-gost`    
-- `nvm install v14.19.0`
-- `nvm use v14.19.0`
+- `cd *parent-directory-of-repository*\usdr-gost`
+- Lookup node version in [.nvmrc](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/.nvmrc)
+- Use it to install node, e.g   
+    - `nvm install v16.14.0`
+    - `nvm use v16.14.0`
 - `npm i yarn@^1.22.4 -g`
 
 Configure repository (PowerShell as yourself)    
