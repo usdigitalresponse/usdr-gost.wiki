@@ -39,12 +39,13 @@ Configure repository (PowerShell as yourself)
 
 Verify frontend server runs (another PowerShell session as yourself)    
 - `.\packages\client\.env.ps1`
-- `yarn client:start`  
+- `yarn start:client`  
 - Wait for  
     - `App running at:`
     - `- Local:   http://localhost:8080/`
 
 Verify backend server runs (PowerShell as yourself)  
+- `.\packages\server\.env.ps1`
 - `yarn start:server`
 - Wait for `App running on port 3000!`
 
@@ -54,7 +55,7 @@ Verify connection to local frontend server
 Set up connection to email server  
 - Follow instructions for "Setup Gmail" in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)
 - You may want to set up a new Gmail account
-- Restart backend server after editing and running server .env.ps1
+- Restart backend server after editing and running `.\packages\server\.env.ps1`
 
 Add yourself as a user
 - `psql -h localhost -p 5432 -U postgres`
