@@ -4,7 +4,6 @@
 Clone repository (Powershell as yourself, e.g., non-Administrator)  
 - `cd *parent-directory-of-repository*`
 - `git clone https://github.com/usdigitalresponse/usdr-gost.git`
-- Use a PowerShell as non-Admin for git command line in the future.
 
 Install [Postgres](https://www.postgresql.org/download/windows/)  
 - Take all defaults
@@ -26,6 +25,7 @@ Install nvm and node (PowerShell as Adminstrator)
     - `nvm install v16.14.0`
     - `nvm use v16.14.0`
 - `npm i yarn@^1.22.4 -g`
+- *You will have to run PowerShell as Administrator if you need to upgrade Node in the future.*
 
 Configure repository (PowerShell as yourself)    
 - `cd *parent-directory-of-repository*\usdr-gost`    
