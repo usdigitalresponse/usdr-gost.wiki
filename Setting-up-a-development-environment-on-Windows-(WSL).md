@@ -61,7 +61,7 @@ For the `client` server in `./packages/client`, wait for the `App running at:` m
 
 Set up GMail **TODO**
 ***
-To turn off the scraper in the server, change this line in the `server/.env` file:  
+To turn off the scraper in the server, change this line in the `packages/server/.env` file:  
 `ENABLE_GRANTS_SCRAPER=true`
 
 
