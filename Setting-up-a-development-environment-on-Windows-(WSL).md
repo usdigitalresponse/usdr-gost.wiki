@@ -29,10 +29,10 @@ In Ubuntu terminal:
 * `sudo service postgresql start`
 
 Using `psql`, create databases:  
-`sudo -u postgres psql`  
-`CREATE DATABASE usdr_grants;`  
-`CREATE DATABASE usdr_grants_test;`  
-`exit` (psql)  
+    - `sudo -u postgres psql`  
+    - `CREATE DATABASE usdr_grants;`  
+    - `CREATE DATABASE usdr_grants_test;`  
+    - `exit`  
 
 `cd <directory to contain your repository>`, e.g, /mnt/c/Users/chris/Documents/Github   
 `git clone https://github.com/usdigitalresponse/usdr-gost.git`   
