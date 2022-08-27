@@ -3,7 +3,7 @@
 **Got as far as getting the servers to run, but got blocked when couldn't setup GMail, so couldn't log into the local server.**
   
 Requires: [git command line](https://git-scm.com/downloads)  
-Takes: A few hours (or longer if you have to debug and fix anything)
+Takes: A few hours *(longer if you have to debug and fix anything)*
 
 Create a Windows Subsystem for Linux instance of Ubuntu:
 * Microsoft Store App
