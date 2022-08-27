@@ -1,6 +1,14 @@
 # Not working.
 
-**Got as far as getting the servers to run, but got blocked when couldn't setup GMail, so couldn't log into the local server.**
+`Cloning into 'usdr-gost'...`  
+`remote: Enumerating objects: 6620, done`  
+`remote: Counting objects: 100% (1600/1600), done.`  
+`remote: Compressing objects: 100% (696/696), done.`  
+`error: RPC failed; curl 56 GnuTLS recv error (-24): Decryption has failed.`  
+`error: 1240 bytes of body are still expected`
+`fetch-pack: unexpected disconnect while reading sideband packet`  
+`fatal: early EOF`
+`fatal: fetch-pack: invalid index-pack output`    
   
 Requires: [git command line](https://git-scm.com/downloads)  
 Takes: A few hours *(longer if you have to debug and fix anything)*
