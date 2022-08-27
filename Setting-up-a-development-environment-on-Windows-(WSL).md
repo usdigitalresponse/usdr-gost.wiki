@@ -3,14 +3,14 @@
 **Got as far as getting the servers to run, but got blocked when couldn't setup GMail, so couldn't log into the local server.**
   
 Requires: [git command line](https://git-scm.com/downloads)  
-Takes: A few hours (or more if you have to debug and fix anything)
+Takes: A few hours (or longer if you have to debug and fix anything)
 
 Create a Windows Subsystem for Linux instance of Ubuntu:
 * Microsoft Store App
 * ![image](https://user-images.githubusercontent.com/3921494/183301310-c5f0fb22-cd4d-4ffb-9b37-f0079d2e2fd9.png)
 * [Enable WSL](https://answers.microsoft.com/en-us/insider/forum/all/how-to-enable-the-windows-subsystem-for-linux/16e8f2e8-4a6a-4325-a89a-fd28c7841775)
 * ![image](https://user-images.githubusercontent.com/3921494/183302529-e7524548-faae-4fe8-aec7-d9b3ffc1b088.png)
-* [Make copy/paste easier](https://codetryout.com/wsl-enable-ctrl-c-and-v/) *Note that you'll still need ctrl-enter for passwords.*
+* [Make copy/paste easier](https://codetryout.com/wsl-enable-ctrl-c-and-v/) *Note that you may still need ctrl-enter to paste passwords.*
 
 In Ubuntu terminal:  
 `sudo apt update`  
