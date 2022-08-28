@@ -1,15 +1,5 @@
 # Not working.
 
-`Cloning into 'usdr-gost'...`  
-`remote: Enumerating objects: 6620, done`  
-`remote: Counting objects: 100% (1600/1600), done.`  
-`remote: Compressing objects: 100% (696/696), done.`  
-`error: RPC failed; curl 56 GnuTLS recv error (-24): Decryption has failed.`  
-`error: 1240 bytes of body are still expected`
-`fetch-pack: unexpected disconnect while reading sideband packet`  
-`fatal: early EOF`
-`fatal: fetch-pack: invalid index-pack output`    
-  
 Requires: [git command line](https://git-scm.com/downloads)  
 Takes: A few hours *(longer if you have to debug and fix anything)*
 
@@ -42,6 +32,8 @@ In Ubuntu terminal:
     * `CREATE DATABASE usdr_grants;`  
     * `CREATE DATABASE usdr_grants_test;`  
     * `exit`  
+
+[Rebuild git client](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-rebuild-git-client) to avoid this: `error: RPC failed; curl 56 GnuTLS recv error (-24): Decryption has failed.`  
 
 `cd <directory to contain your repository>`, e.g, /mnt/c/Users/chris/Documents/Github   
 `git clone https://github.com/usdigitalresponse/usdr-gost.git`   
