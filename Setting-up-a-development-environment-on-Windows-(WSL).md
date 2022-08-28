@@ -33,6 +33,7 @@ In Ubuntu terminal:
     * `CREATE DATABASE usdr_grants_test;`  
     * `exit`  
 
+# Doesn't work
 [Rebuild git client](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-rebuild-git-client) to avoid this: `error: RPC failed; curl 56 GnuTLS recv error (-24): Decryption has failed.`  
 
 `cd <directory to contain your repository>`, e.g, /mnt/c/Users/chris/Documents/Github   
