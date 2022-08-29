@@ -45,6 +45,7 @@ Verify frontend server runs (another PowerShell session as yourself)
 - Wait for  
     - `App running at:`
     - `- Local:   http://localhost:8080/`
+- If you get errors about CRLF, ctrl-C twice, wait a few minutes and try again.
 
 Verify backend server runs (PowerShell as yourself)  
 - `.\packages\server\.env.ps1`
