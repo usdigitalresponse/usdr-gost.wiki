@@ -5,8 +5,6 @@ In Ubuntu terminal:
 `sudo apt update`  
 `sudo apt upgrade -y`  
 
-`exit` terminal and restart (`ubuntu`)
-
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service...`
 * Modify `/etc/postgresql/`_NN_`/main/postgresql.conf` as described
