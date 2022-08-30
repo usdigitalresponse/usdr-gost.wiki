@@ -1,2 +1,1 @@
-`git pull`  
-`npx lerna bootstrap`
+`git pull; npx lerna bootstrap`
