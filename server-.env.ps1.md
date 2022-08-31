@@ -4,7 +4,7 @@ $Env:POSTGRES_TEST_URL="postgresql://postgres:_**POSTGRES_USER_PASSWORD_HERE**_@
 $Env:COOKIE_SECRET="itsasecretsecretsecret"
 
 $Env:API_DOMAIN="http://localhost:3000"  
-$Env:WEBSITE_DOMAIN="http://localhost:8000"  
+$Env:WEBSITE_DOMAIN="http://localhost:8080"  
 
 $Env:STATE_NAME="Nevada"  
 
