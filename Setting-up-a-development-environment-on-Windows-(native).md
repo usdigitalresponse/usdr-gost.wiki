@@ -75,6 +75,6 @@ Add yourself as a user
     - `exit`
 
 Login to local client
-- You should get an email containing a login link, but you will have to change the port in that link to 8080.
+- You should get an email containing a login link that will take you to your local server.
 
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
