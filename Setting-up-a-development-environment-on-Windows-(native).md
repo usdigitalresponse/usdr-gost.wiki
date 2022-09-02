@@ -60,9 +60,6 @@ Verify backend server runs (PowerShell as yourself)
 - `yarn start:server`
 - Wait for `App running on port 3000!`
 
-Verify connection to local frontend server
-- In browser: `http://localhost:8080/`
-
 Set up connection to email server  
 - Follow instructions for "Setup Gmail" in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)
 - You may want to set up a new Gmail account
@@ -74,7 +71,8 @@ Add yourself as a user
     - `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here’ , 'your name here', 1, 0, 1);`
     - `exit`
 
-Login to local client
-- You should get an email containing a login link that will take you to your local server.
+Login
+- In browser: `http://localhost:8080/`
+- You should get an email containing a login link that will get you into your local server.
 
 *Modified from instructions in [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).*  
