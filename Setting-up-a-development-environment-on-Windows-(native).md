@@ -45,7 +45,7 @@ Verify frontend server runs (another PowerShell session as yourself)
 - Wait for  
     - `App running at:`
     - `- Local:   http://localhost:8080/`
-- If you get errors: `Expected linebreaks to be 'LF' but found 'CRLF'  linebreak-style`, try this change in  (but don't check it in!):
+- If you get errors: `Expected linebreaks to be 'LF' but found 'CRLF'  linebreak-style`, try this change in [.eslint.js](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/packages/client/.eslintrc.js) (but don't check it in!):
 
 `@@ -22,6 +22,7 @@ module.exports = {`  
 `     'func-names': 'off'  ,`  
