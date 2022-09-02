@@ -27,7 +27,7 @@ $Env:SES_REGION="us-east-1"
 $Env:NOTIFICATIONS_EMAIL="grants-identification@usdigitalresponse.org"  
 
 \# Email Server:  
-$Env:NODEMAILER_HOST="smtp.gmail.com"
+$Env:NODEMAILER_HOST="smtp.gmail.com"  
 $Env:NODEMAILER_PORT="465"  
 $Env:NODEMAILER_EMAIL="_**EMAIL_ADDRESS_OF_YOUR_ACCOUNT_FOR_LOCAL_SERVER_TO_USE**_"  
 $Env:NODEMAILER_EMAIL_PW="_**APP_PASSWORD_FOR_THAT_ACCOUNT**_"  
