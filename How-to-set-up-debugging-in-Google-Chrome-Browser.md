@@ -32,3 +32,7 @@
 - View variables, stack, step through, etc. in right pane
 - ![image](https://user-images.githubusercontent.com/3921494/188326267-e2888dce-8511-4c96-a428-309f2aa8cd33.png)
 - **TODO figure out how to set breakpoints in Vue files.**
+
+Tried to add debugger statement to vue file, got
+![image](https://user-images.githubusercontent.com/3921494/188331643-fcec2675-b957-443c-8d9b-75390cd50e56.png)
+
