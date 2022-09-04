@@ -16,6 +16,6 @@ See [setup instructions](https://github.com/usdigitalresponse/usdr-gost/wiki/Set
 
 ### Connect
 ![image](https://user-images.githubusercontent.com/3921494/188325876-5bdc1fb1-037d-4906-9fc2-b25c78cbef30.png)  
-
+![image](https://user-images.githubusercontent.com/3921494/188325921-84616919-0142-4f38-b040-9f2776eddfa0.png)
 
 ### Allow Chrome to access your filesystem
