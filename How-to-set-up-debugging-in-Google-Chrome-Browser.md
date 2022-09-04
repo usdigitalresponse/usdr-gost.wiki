@@ -21,7 +21,8 @@
 
 ### Allow Chrome to access your filesystem
 - ![image](https://user-images.githubusercontent.com/3921494/188325990-6367cb5f-672b-43be-b86d-9d9435b988ee.png)  
-- Click "Allow" in banner at top of window  
+- Click "Allow" in banner at top of window (do for each folder)
+- ![image](https://user-images.githubusercontent.com/3921494/188328142-5b2e21fa-2f95-40b1-a0eb-811b6e3b1159.png)
 
 ### Debug
 - Ctrl-P to open file
