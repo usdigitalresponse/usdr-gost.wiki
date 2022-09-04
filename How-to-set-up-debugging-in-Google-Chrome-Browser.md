@@ -8,7 +8,8 @@
 - OK
 
 ### Setup server to run with debug switch
-![image](https://user-images.githubusercontent.com/3921494/188325519-4ddf4daf-6ede-45db-ab6b-3e91a5858468.png)
+![image](https://user-images.githubusercontent.com/3921494/188325560-577d3441-fe09-4869-af53-d7c7783ed79a.png)
+
 
 ### Connect
 
