@@ -31,4 +31,4 @@
 - ![image](https://user-images.githubusercontent.com/3921494/188327935-26e1cc81-d446-491d-858f-08786c1168f3.png)
 - View variables, stack, step through, etc. in right pane
 - ![image](https://user-images.githubusercontent.com/3921494/188326267-e2888dce-8511-4c96-a428-309f2aa8cd33.png)
-- **TODO verify Vue debugging.**
+- **TODO figure out how to set breakpoints in Vue files.**
