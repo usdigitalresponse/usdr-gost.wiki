@@ -3,6 +3,7 @@
 - Click
 - Install
 - OK
+- https://www.digitalocean.com/community/tutorials/how-to-debug-components-state-and-events-with-vue-js-devtools
 
 ### Setup server to run with debug switch
 - ![image](https://user-images.githubusercontent.com/3921494/188325560-577d3441-fe09-4869-af53-d7c7783ed79a.png)
