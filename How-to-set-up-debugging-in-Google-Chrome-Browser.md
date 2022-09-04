@@ -1,24 +1,23 @@
 ## In progress...
 
 ### Install Chrome extension
-![image](https://user-images.githubusercontent.com/3921494/188325323-8d3c40f0-4398-4bb2-86dc-d310e0c78c34.png)
-
+- ![image](https://user-images.githubusercontent.com/3921494/188325323-8d3c40f0-4398-4bb2-86dc-d310e0c78c34.png)
 - Click
 - Install
 - OK
 
 ### Setup server to run with debug switch
-![image](https://user-images.githubusercontent.com/3921494/188325560-577d3441-fe09-4869-af53-d7c7783ed79a.png)
+- ![image](https://user-images.githubusercontent.com/3921494/188325560-577d3441-fe09-4869-af53-d7c7783ed79a.png)
 
 ### Run client and server
-See [setup instructions](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-native-Windows)  
-![image](https://user-images.githubusercontent.com/3921494/188325753-4b5a8663-8269-42d9-ae7f-0776469521f8.png)
+- See [setup instructions](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-native-Windows)  
+- ![image](https://user-images.githubusercontent.com/3921494/188325753-4b5a8663-8269-42d9-ae7f-0776469521f8.png)
 
 ### Connect
-![image](https://user-images.githubusercontent.com/3921494/188325876-5bdc1fb1-037d-4906-9fc2-b25c78cbef30.png)  
+- ![image](https://user-images.githubusercontent.com/3921494/188325876-5bdc1fb1-037d-4906-9fc2-b25c78cbef30.png)  
   
-![image](https://user-images.githubusercontent.com/3921494/188325921-84616919-0142-4f38-b040-9f2776eddfa0.png)
+- ![image](https://user-images.githubusercontent.com/3921494/188325921-84616919-0142-4f38-b040-9f2776eddfa0.png)
 
 ### Allow Chrome to access your filesystem
-![image](https://user-images.githubusercontent.com/3921494/188325990-6367cb5f-672b-43be-b86d-9d9435b988ee.png)  
-Click "Allow" in banner at top of window  
+- ![image](https://user-images.githubusercontent.com/3921494/188325990-6367cb5f-672b-43be-b86d-9d9435b988ee.png)  
+- Click "Allow" in banner at top of window  
