@@ -11,7 +11,7 @@
 ![image](https://user-images.githubusercontent.com/3921494/188325560-577d3441-fe09-4869-af53-d7c7783ed79a.png)
 
 ### Run client and server
-See [setup instructions](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-native-Windows)
+See [setup instructions](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-native-Windows)  
 ![image](https://user-images.githubusercontent.com/3921494/188325753-4b5a8663-8269-42d9-ae7f-0776469521f8.png)
 
 ### Connect
