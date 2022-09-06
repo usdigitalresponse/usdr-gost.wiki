@@ -11,7 +11,8 @@ Create a Windows Subsystem for Linux instance of Ubuntu:
 * Install. If the text-input screen comes up, use tab and enter to navigate, not mouse-clicks.
     * ![image](https://user-images.githubusercontent.com/3921494/183302529-e7524548-faae-4fe8-aec7-d9b3ffc1b088.png)
 * Take defaults
-* [Make copy/paste easier](https://codetryout.com/wsl-enable-ctrl-c-and-v/)
+* [Make copy/paste easier](https://codetryout.com/wsl-enable-ctrl-c-and-v/) *You may need to use shift-insert to paste password prompts.*
+
 
 In Ubuntu terminal:  
 `sudo apt update`  
