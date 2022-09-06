@@ -30,7 +30,6 @@ In Ubuntu terminal:
 
 ![image](https://user-images.githubusercontent.com/3921494/180821983-c0f35a6e-fd1a-496a-8189-1010620b0ac3.png)
 
-* `sudo service postgresql stop`
 * `sudo service postgresql start`
 
 * Using `psql`, create databases:  
