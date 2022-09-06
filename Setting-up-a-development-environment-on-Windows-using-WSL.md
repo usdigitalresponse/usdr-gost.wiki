@@ -19,8 +19,6 @@ In Ubuntu terminal:
 `sudo apt update`  
 `sudo apt upgrade -y`  
 
-[Install and use zsh](https://www.tecmint.com/install-zsh-in-ubuntu/). Take defaults unless you know what you're doing.
-
 `exit` terminal and restart (`ubuntu`)
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
