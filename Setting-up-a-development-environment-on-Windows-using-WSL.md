@@ -65,7 +65,7 @@ Add the following to ~/.bashrc (`vim ~/.bashrc`):
 `export $(cat .env)`  
 
 Restart Ubuntu terminal.  
-Run the yarn setup commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
+Run the yarn db commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
 Run the backend and client servers using the yarn commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
 For the `server`, wait for the `App running on part 3000!` message.  
 For the `client` server in `./packages/client`, wait for the `App running at:` messages.
