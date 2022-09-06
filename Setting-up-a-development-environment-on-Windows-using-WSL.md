@@ -55,6 +55,7 @@ Make it executable and run it:
 
 (Took `real    14m49.897s` on my system.)
 
+# Doesn't work, try embedding directly into .bashrc
 Edit .env file(s) as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).
 
 Add the following to ~/.bashrc (`vim ~/.bashrc`):  
