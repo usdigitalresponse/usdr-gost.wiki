@@ -22,7 +22,7 @@ In Ubuntu terminal:
 `exit` terminal and restart (`ubuntu`)
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
-* Execute commands up to and including `sudo service...`
+* Execute commands up to and including `sudo service postgresql status`
 * Modify `/etc/postgresql/`_NN_`/main/postgresql.conf` as described
 * In `/etc/postgresql/`_NN_`/main/pg_hba.conf`, set the IPv4 and IPv6 'METHOD' to 'trust'. 
 
