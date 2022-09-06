@@ -19,7 +19,7 @@ In Ubuntu terminal:
 `sudo apt update`  
 `sudo apt upgrade -y`  
 
-# Maybe have to install (and use) zsh?
+# Maybe have to [install and use zsh](https://www.tecmint.com/install-zsh-in-ubuntu/)?
 
 `exit` terminal and restart (`ubuntu`)
 
