@@ -69,8 +69,5 @@ For the `server`, wait for the `App running on part 3000!` message.
 For the `client` server in `./packages/client`, wait for the `App running at:` messages.
 
 Set up GMail **TODO**
-***
-To turn off the scraper in the server, change this line in the `packages/server/.env` file:  
-`ENABLE_GRANTS_SCRAPER=true`
 
 
