@@ -65,7 +65,8 @@ Add the following to ~/.bashrc (`vim ~/.bashrc`):
 # Currently fails here  
 `export $(cat .env)`  
 
-Restart Ubuntu terminal.  
+Restart Ubuntu terminal. 
+`nvm use v16.14.0`   
 Run the yarn db commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
 Run the backend and client servers using the yarn commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
 For the `server`, wait for the `App running on part 3000!` message.  
