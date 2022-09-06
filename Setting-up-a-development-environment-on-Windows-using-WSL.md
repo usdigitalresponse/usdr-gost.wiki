@@ -41,7 +41,7 @@ In Ubuntu terminal:
 ### Switch to powershell window to use Git, since unable to rebuild git in WSL/Ubuntu
 [Rebuild git client](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-rebuild-git-client) to avoid this: `error: RPC failed; curl 56 GnuTLS recv error (-24): Decryption has failed.`  
 
-`cd <directory to contain your repository>`, e.g, /mnt/c/Users/chris/Documents/Github   
+`cd <directory to contain your repository>`, e.g, `cd /mnt/c/Users/chris/Documents/Github`   
 `git clone https://github.com/usdigitalresponse/usdr-gost.git`   
 `cd usdr-gost/`  
 
