@@ -1,4 +1,4 @@
-### In progress...
+# Not working (yet...)
 
 https://highlandsolutions.com/blog/advanced-javascript-debugging-with-vue-js-in-chrome 
 
