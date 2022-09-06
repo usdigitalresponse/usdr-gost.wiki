@@ -60,7 +60,8 @@ Edit .env file(s) as described in the [Readme.MD](https://github.com/usdigitalre
 Add the following to ~/.bashrc (`vim ~/.bashrc`):  
 `cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/client` # (replace with your path)  
 `export $(cat .env)`  
-`cd ../server`  
+`cd ../server`
+# Currently fails here  
 `export $(cat .env)`  
 
 Restart Ubuntu terminal.  
