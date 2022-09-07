@@ -55,7 +55,7 @@ Make it executable and run it:
 
 (Took `real    14m49.897s` on my system.)
 
-# zsh ???
+# TODO: Figure out how to fix errors while trying to add env variables to server environment.
 Edit .env file(s) as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).
 
 Add the following to ~/.bashrc (`vim ~/.bashrc`):  
