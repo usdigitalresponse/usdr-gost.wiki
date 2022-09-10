@@ -34,7 +34,7 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
 
 * Back to WSL  
     * `cd <directory to contain your repository>`, e.g, `cd /mnt/c/Users/chris/Documents/Github`     
-*    `cd usdr-gost/`  
+    * `cd usdr-gost/`  
 
 * Create a shell script “bootstrap.sh” containing [this](https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh).  
     * Use vim editor to get line endings correct.
