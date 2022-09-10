@@ -46,13 +46,13 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
     * *(Took `real    14m49.897s` on my system.)*
 
 # TODO: Figure out how to fix errors while trying to add env variables to server environment.
-Edit .env file(s) as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).
+Edit the `../.env.server` file as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).
 
 Add the following to ~/.bashrc (`vim ~/.bashrc`):  
 `cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/client` # (replace with your path)  
 `export $(cat .env)`  
-`cd ../server` 
-`export $(cat .env)`  
+`cd ../../` 
+`export $(cat ../.env.server)`  
 
 Restart Ubuntu terminal.   
 Run the yarn db commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
