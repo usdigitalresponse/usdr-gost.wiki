@@ -41,7 +41,7 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
     * _(to be pushed to USDR github when it works)_  
  
 * Make it executable and run it:  
-    * `chmod ./bootstrap.sh a+x`  
+    * `chmod a+x ./bootstrap.sh`  
     * `time ./bootstrap.sh`  
     * *(Took `real    14m49.897s` on my system.)*
 
