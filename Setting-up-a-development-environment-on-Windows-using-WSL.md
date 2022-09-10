@@ -45,8 +45,10 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
     * `time ./bootstrap.sh`  
     * *(Took `real    14m49.897s` on my system.)*
 
+
+Setup your email account is described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)  
 # TODO: Figure out how to fix errors while trying to add env variables to server environment.
-Edit the `../.env.server` file as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).
+Edit the `../.env.server` file as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
 
 Add the following to ~/.bashrc (`vim ~/.bashrc`):  
 `cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/client` # (replace with your path)  
