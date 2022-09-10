@@ -29,10 +29,13 @@ In Ubuntu terminal:
     * `exit`  
 
 Switch to **Powershell** window to use Git
-* Unable to rebuild git in WSL/Ubuntu as described here [Rebuild git client](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-rebuild-git-client) to avoid this: `error: RPC failed; curl 56 GnuTLS recv error (-24): Decryption has failed.`  
-
-`cd <directory to contain your repository>`, e.g, `cd /mnt/c/Users/chris/Documents/Github`   
+`cd <directory to contain your repository>`, e.g, `cd c:\Users\chris\Documents\Github`   
 `git clone https://github.com/usdigitalresponse/usdr-gost.git`   
+
+    * Unable to rebuild git in WSL/Ubuntu as described here [Rebuild git client](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-rebuild-git-client) to avoid this: `error: RPC failed; curl 56 GnuTLS recv error (-24): Decryption has failed.`  
+
+Back to WSL
+`cd <directory to contain your repository>`, e.g, `cd /mnt/c/Users/chris/Documents/Github`   
 `cd usdr-gost/`  
 
 Create a shell script “bootstrap.sh” containing [this](https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh).  
