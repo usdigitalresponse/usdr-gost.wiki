@@ -1,6 +1,4 @@
-# Not working (yet).
-
-Requires: [git command line](https://git-scm.com/downloads)  
+Requires: git command line  
 Takes: A few hours *(longer if you have to debug and fix anything)*
 
 [Create a Windows Subsystem for Linux instance of Ubuntu](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)
