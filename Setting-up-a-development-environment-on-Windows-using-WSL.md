@@ -89,5 +89,3 @@ Restart Ubuntu terminal.
     * Wait for `App running at:` messages.
 
 * Browser: `localhost:8080`
-    * `TypeError: Cannot read properties of undefined (reading 'role_id')`
-
