@@ -53,7 +53,12 @@ Setup your email account and app password as described in the [Readme.MD](https:
     * `export $(cat ../server.env.sh)`  
 
 Restart Ubuntu terminal.  
-`sudo service postgresql start`  
+`sudo service postgresql start`
+* Setup the database
+    * `cd <path-to-repository>/packages/server` e.g. `cd /mnt/c/Users/chris/Documents/Github/usdr-gost`
+    * `yarn db:migrate` 
+    * `yarn db:seed`
+
 Run the yarn db commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
 _**Fails**_:  
 `role "chris" does not exist`  
