@@ -1,5 +1,5 @@
 *Requires:* git command line  
-*Takes:* A few hours *(longer if you have to debug and fix anything)*
+*Takes:* A few hours *(longer if you have to debug and fix anything)*  
 *Last verified:* 2022.Sep.12
 
 [Create a Windows Subsystem for Linux instance of Ubuntu](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)
