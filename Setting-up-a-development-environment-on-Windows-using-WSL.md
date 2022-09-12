@@ -68,7 +68,7 @@ Restart Ubuntu terminal.
     * New Ubuntu terminal
     * `cd <path-to-repository>` e.g. `cd /mnt/c/Users/chris/Documents/Github/usdr-gost`
     * `yarn start:client`
-    * Wait for `App running at: nnnn` messages.
+    * Wait for `App running at:` messages.
 
 * Browser: `localhost:8080`
 
