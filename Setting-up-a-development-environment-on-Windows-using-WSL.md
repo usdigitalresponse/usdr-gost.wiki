@@ -27,13 +27,9 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
     * `CREATE DATABASE usdr_grants_test;`  
     * `exit`  
 
-* Switch to **Powershell** window to use Git  
-    * `cd <directory to contain your repository>`, e.g, `cd c:\Users\chris\Documents\Github`     
-    * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
-    * *Note: I was unable to rebuild git in WSL/Ubuntu as described here:* [Rebuild git client](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-rebuild-git-client) to avoid this: `error: RPC failed; curl 56 GnuTLS recv error (-24): Decryption has failed.`  
-
-* Back to WSL  
+git clone repository
     * `cd <directory to contain your repository>`, e.g, `cd /mnt/c/Users/chris/Documents/Github`     
+    * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
     * `cd usdr-gost/`  
 
 * Create a shell script “bootstrap.sh” containing [this](https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh).  
