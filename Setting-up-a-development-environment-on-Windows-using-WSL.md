@@ -70,16 +70,19 @@ Restart Ubuntu terminal.
     * `yarn start:client`
     * Wait for `App running at:` messages.
 
-* Browser: `localhost:8080`
-
 * Run server automated tests
     * `cd packages/server`
     * `yarn test`
+    * ... `Done in 66.44s.`
     * `yarn test:apis`
+    * ... `Done in 37.94s.`
 
 * Run client automated tests
     * `cd packages/client`
     * `yarn test`
+    * ... ``
     * `yarn test:e2e`
+    * ... ``
 
+* Browser: `localhost:8080`
 
