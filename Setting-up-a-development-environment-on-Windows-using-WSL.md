@@ -1,4 +1,4 @@
-# Not working.
+# Not working (yet).
 
 Requires: [git command line](https://git-scm.com/downloads)  
 Takes: A few hours *(longer if you have to debug and fix anything)*
