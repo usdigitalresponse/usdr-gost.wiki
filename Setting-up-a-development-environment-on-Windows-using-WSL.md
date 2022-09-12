@@ -55,7 +55,7 @@ Setup your email account and app password as described in the [Readme.MD](https:
 Restart Ubuntu terminal.  
 `sudo service postgresql start`
 * Setup the database
-    * `cd <path-to-repository>/packages/server` e.g. `cd /mnt/c/Users/chris/Documents/Github/usdr-gost`
+    * `cd <path-to-repository>/packages/server` e.g. `cd /mnt/c/Users/chris/Documents/Github/usdr-gost/packages/server`
     * `yarn db:migrate` 
     * `yarn db:seed`
 
