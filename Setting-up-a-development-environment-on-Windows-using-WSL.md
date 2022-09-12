@@ -46,7 +46,7 @@ Edit the `../.env.server` file as described in the [Readme.MD](https://github.co
 
 * Add the following to ~/.bashrc (`vim ~/.bashrc`):  
     * `cd /mnt/c/Users/chris/Documents/Github/` # (replace with your path)  
-    * `export $(cat .env.server)`  
+    * `export $(cat ./.env.server)`  
 
 Restart Ubuntu terminal.   
 Run the yarn db commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
