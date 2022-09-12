@@ -59,17 +59,6 @@ Restart Ubuntu terminal.
     * `yarn db:migrate` 
     * `yarn db:seed`
 
-* Run the backend server
-    * `cd ../..`
-    * `yarn start:server`
-    * Wait for the `App running on port 3000!` message.
-
-* Run the frontend server
-    * New Ubuntu terminal
-    * `cd <path-to-repository>` e.g. `cd /mnt/c/Users/chris/Documents/Github/usdr-gost`
-    * `yarn start:client`
-    * Wait for `App running at:` messages.
-
 * Run server automated tests
     * `cd packages/server`
     * `yarn test`
@@ -81,6 +70,17 @@ Restart Ubuntu terminal.
     * `cd packages/client`
     * `yarn test`
     * ... `Done in 124.45s.`
+
+* Run the backend server
+    * `cd ../..`
+    * `yarn start:server`
+    * Wait for the `App running on port 3000!` message.
+
+* Run the frontend server
+    * New Ubuntu terminal
+    * `cd <path-to-repository>` e.g. `cd /mnt/c/Users/chris/Documents/Github/usdr-gost`
+    * `yarn start:client`
+    * Wait for `App running at:` messages.
 
 * Browser: `localhost:8080`
     * `TypeError: Cannot read properties of undefined (reading 'role_id')`
