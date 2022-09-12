@@ -27,6 +27,12 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
     * `CREATE DATABASE usdr_grants_test;`  
     * `exit`  
 
+Add yourself as a user
+* `psql -h localhost -p 5432 -U postgres`
+    * `\c usdr_grants;`
+    * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here’ , 'your name here', 1, 0, 1);`
+    * `exit`
+
 * git clone repository:  
     * `cd <directory to contain your repository>`, e.g, `cd /mnt/c/Users/chris/Documents/Github`     
     * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
