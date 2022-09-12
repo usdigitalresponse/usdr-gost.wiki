@@ -52,8 +52,8 @@ Setup your email account and app password as described in the [Readme.MD](https:
     * `cd /mnt/c/Users/chris/Documents/Github/` # (replace with your path)  
     * `export $(cat ../server.env.sh)`  
 
-Restart Ubuntu terminal.
-`sudo service postgresql start`     
+Restart Ubuntu terminal.  
+`sudo service postgresql start`  
 Run the yarn db commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
 _**Fails**_:  
 `role "chris" does not exist`  
