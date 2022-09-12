@@ -41,7 +41,7 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
     * `time ./bootstrap.sh`  
     * *(Took `real    14m49.897s` on my system.)*
 
-Setup your email account as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)  
+Setup your email account and app password as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)  
 * Edit the `../server.env.sh` file as follows:  
     * `POSTGRES_URL="postgresql://postgres:your.ubuntu.password@localhost:5432/usdr_grants"`
     * `POSTGRES_TEST_URL="postgresql://postgres:your.ubuntu.password@localhost:5432/usdr_grants_test"`
