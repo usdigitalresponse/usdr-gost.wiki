@@ -59,14 +59,16 @@ Restart Ubuntu terminal.
     * `yarn db:migrate` 
     * `yarn db:seed`
 
-Run the yarn db commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
-_**Fails**_:  
-`role "chris" does not exist`  
-`error: role "chris" does not exist`  
+* Run the backend server
+    * `cd ../..`
+    * `yarn start:server`
+    * Wait for the `App running on part 3000!` message.
 
-Run the backend and client servers using the yarn commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
-For the `server`, wait for the `App running on part 3000!` message.  
-For the `client` server in `./packages/client`, wait for the `App running at:` messages.
+* Run the frontend server
+    * New Ubuntu terminal
+    * `cd <path-to-repository>` e.g. `cd /mnt/c/Users/chris/Documents/Github/usdr-gost`
+    * `yarn start:client`
+    * Wait for the `App running at:` messages.
 
 
 
