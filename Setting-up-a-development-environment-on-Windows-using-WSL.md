@@ -52,9 +52,8 @@ Restart Ubuntu terminal.
 `sudo service postgresql start`     
 Run the yarn db commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
 _**Fails**_:  
-`server: Using environment: development`    
-`server: Unable to acquire a connection`  
-`server: Error: Unable to acquire a connection`
+`role "chris" does not exist`  
+`error: role "chris" does not exist`  
 
 Run the backend and client servers using the yarn commands in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost).  
 For the `server`, wait for the `App running on part 3000!` message.  
