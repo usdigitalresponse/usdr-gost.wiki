@@ -24,8 +24,7 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
 * Using `psql`, create databases:  
     * `sudo -u postgres psql`  
     * `CREATE DATABASE usdr_grants;`  
-    * `CREATE DATABASE usdr_grants_test;`  
-    * `exit`  
+    * `CREATE DATABASE usdr_grants_test;`   
 
 * Add yourself as a user
     * `\c usdr_grants;`
