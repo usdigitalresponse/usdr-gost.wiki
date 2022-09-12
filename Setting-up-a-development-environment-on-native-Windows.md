@@ -1,3 +1,5 @@
+May not work. Try https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-Windows-using-WSL instead.
+
 _Currently allows you to run frontend and backend servers and connect to them.  
 Does not allow you to `git commit` without using `--no-verify`.  
 Also does not allow running automated tests._  
