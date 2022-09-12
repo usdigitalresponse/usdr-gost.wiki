@@ -1,4 +1,6 @@
-Currently allows you to run frontend and backend servers and connect to them. Does not allow you to `git commit` without using `--no-verify`. Also does not allow running automated tests.
+_Currently allows you to run frontend and backend servers and connect to them.  
+Does not allow you to `git commit` without using `--no-verify`.  
+Also does not allow running automated tests._  
 
 *This will take a few hours (or longer if you hit errors)*  
 *Requires:* git command line 
