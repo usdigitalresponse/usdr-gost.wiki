@@ -62,16 +62,24 @@ Restart Ubuntu terminal.
 * Run the backend server
     * `cd ../..`
     * `yarn start:server`
-    * Wait for the `App running on part 3000!` message.
+    * Wait for the `App running on port 3000!` message.
 
 * Run the frontend server
     * New Ubuntu terminal
     * `cd <path-to-repository>` e.g. `cd /mnt/c/Users/chris/Documents/Github/usdr-gost`
     * `yarn start:client`
-    * Wait for the `App running at:` messages.
+    * Wait for `App running at: nnnn` messages.
 
-* Browser: localhost:8080
+* Browser: `localhost:8080`
 
-* To come: running automated tests
+* Run server automated tests
+    * `cd packages/server`
+    * `yarn test`
+    * `yarn test:apis`
+
+* Run client automated tests
+    * `cd packages/client`
+    * `yarn test`
+    * `yarn test:e2e`
 
 
