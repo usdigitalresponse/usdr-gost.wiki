@@ -35,12 +35,12 @@ Configure repository (PowerShell as yourself)
 - Create .env.ps1 files from client & server .env.example files (e.g., `packages\server\.env.example`).
     - [Example client file](https://github.com/usdigitalresponse/usdr-gost/wiki/client-.env.ps1)
     - [Example server file](https://github.com/usdigitalresponse/usdr-gost/wiki/Server-.env.ps1)
-- `.\packages\server\.env.ps1`
+- `..\server.env.ps1`
 - `yarn db:migrate`
 - `yarn db:seed`
 
 Verify frontend server runs (another PowerShell session as yourself)    
-- `.\packages\client\.env.ps1`
+- `..\client.env.ps1`
 - `yarn start:client`  
 - Wait for  
     - `App running at:`
