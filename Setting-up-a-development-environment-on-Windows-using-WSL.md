@@ -28,7 +28,7 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
 
 * Add yourself as a user
     * `\c usdr_grants;`
-    * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here’ , 'your name here', 1, 0, 1);`
+    * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
     * `exit`
 
 * git clone repository:  
