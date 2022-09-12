@@ -80,9 +80,7 @@ Restart Ubuntu terminal.
 * Run client automated tests
     * `cd packages/client`
     * `yarn test`
-    * ... ``
-    * `yarn test:e2e`
-    * ... ``
+    * ... `Done in 124.45s.`
 
 * Browser: `localhost:8080`
     * `TypeError: Cannot read properties of undefined (reading 'role_id')`
