@@ -70,5 +70,8 @@ Restart Ubuntu terminal.
     * `yarn start:client`
     * Wait for the `App running at:` messages.
 
+* Browser: localhost:8080
+
+* To come: running automated tests
 
 
