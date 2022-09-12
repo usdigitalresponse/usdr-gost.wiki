@@ -27,7 +27,7 @@ Takes: A few hours *(longer if you have to debug and fix anything)*
     * `CREATE DATABASE usdr_grants_test;`  
     * `exit`  
 
-git clone repository
+* git clone repository:  
     * `cd <directory to contain your repository>`, e.g, `cd /mnt/c/Users/chris/Documents/Github`     
     * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
     * `cd usdr-gost/`  
