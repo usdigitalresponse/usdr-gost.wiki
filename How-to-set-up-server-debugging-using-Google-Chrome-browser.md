@@ -1,5 +1,5 @@
-### Setup server to run with debug switch
-- ![image](https://user-images.githubusercontent.com/3921494/188325560-577d3441-fe09-4869-af53-d7c7783ed79a.png)
+### Run server to run with debug switch
+`yarn debug:server`
 
 ### Reduce noise in the server console (`../server.env.sh` file)
 ![image](https://user-images.githubusercontent.com/3921494/188327174-789ef277-c73c-4198-b8e0-3242399dc11c.png)
