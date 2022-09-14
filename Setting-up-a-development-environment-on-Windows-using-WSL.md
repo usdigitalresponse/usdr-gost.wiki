@@ -69,11 +69,6 @@ Restart Ubuntu terminal.
     * `yarn test:apis`
     * ... `Done in 37.94s.`
 
-* Run client automated tests
-    * `cd packages/client`
-    * `yarn test`
-    * ... `Done in 124.45s.`
-
 * Run the backend server
     * `cd ../..`
     * `yarn start:server`
