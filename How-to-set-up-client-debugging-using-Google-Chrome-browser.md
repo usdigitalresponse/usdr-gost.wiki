@@ -5,6 +5,12 @@ https://highlandsolutions.com/blog/advanced-javascript-debugging-with-vue-js-in-
 - Click
 - Install
 - OK
+
+***
+Currently manually inserting a 'debugger' statement and re-loading server
+
+***
+
 ![image](https://user-images.githubusercontent.com/3921494/191626300-d0707bfb-3060-4ebd-a6e2-fa12286ba6c7.png)
 
 ![image](https://user-images.githubusercontent.com/3921494/191626292-dbd7f2c4-9a37-4ea3-9d7a-db3ee14750d4.png)
