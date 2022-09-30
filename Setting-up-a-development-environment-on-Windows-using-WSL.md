@@ -80,7 +80,7 @@ Restart Ubuntu terminal.
 
 * Run the frontend server
     * New Ubuntu terminal
-    * `cd <path-to-repository>` e.g. `cd /mnt/c/Users/chris/Documents/Github/usdr-gost`
+    * `cd <path-to-repository>` e.g. `cd ~/github/usdr-gost`
     * `yarn start:client`
     * Wait for `App running at:` messages.
 
