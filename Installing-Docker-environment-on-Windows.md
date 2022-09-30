@@ -16,4 +16,5 @@ Verify in PowerShell:
     * (when integrated) https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
 
 Changes:
+* May have to run Powershell as Administrator
 * Need to copy client .env.example to .env
