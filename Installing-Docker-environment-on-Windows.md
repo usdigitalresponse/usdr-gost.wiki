@@ -8,6 +8,8 @@ Reboot and accept license.
 Verify in PowerShell:  
 * `PS C:\Users\chris\Documents\Github> docker --version`  
 * `Docker version 20.10.17, build 100c701` 
+* `PS C:\Users\chris\Documents\Github> docker-compose --version`  
+* `docker-compose version 1.29.2, build 5becea4c`  
 
 *(Not verified yet!)* Follow instructions in:  
 * https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md
