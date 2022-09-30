@@ -53,7 +53,7 @@ Setup your email account and app password as described in the [Readme.MD](https:
 
 * Add the following to ~/.bashrc (`vim ~/.bashrc`):  
     * `cd /mnt/c/Users/chris/Documents/Github/` # (replace with your path)  
-    * `export $(cat ../server.env.sh)`  
+    * `export $(cat ./server.env.sh)`  
 
 Restart Ubuntu terminal.  
 `sudo service postgresql start`
