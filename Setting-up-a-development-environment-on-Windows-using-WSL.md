@@ -65,7 +65,7 @@ Restart Ubuntu terminal.
 * Run server automated tests
     * `cd packages/server`
     * `yarn test`
-    * ... `Done in MM:SSs.`
+    * ... `Done in 14.41s.`
 
 * Run the backend server
     * `cd ../..`
