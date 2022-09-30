@@ -87,4 +87,4 @@ Restart Ubuntu terminal.
 * Browser: `localhost:8080`
 
 * Notes
-    * You will have to `sudo service postgresql start` after rebooting (...any other conditions need a restart?)
+    * You will have to `sudo service postgresql start` after rebooting your machine, but not if you shutdown and reopen Ubuntu terminal(s).
