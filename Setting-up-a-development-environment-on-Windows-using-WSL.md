@@ -33,7 +33,8 @@
 * git clone repository:  
     * `cd <directory to contain your repository>`, e.g, `cd ~/github/`
         * You can use a native Windows directory, but it will be MUCH slower : e.g.`cd /mnt/c/Users/chris/Documents/Github`
-        * Downside is that you shouldn't create/edit/delete files from Windows. vim, here I come.     
+        * Downside is that you shouldn't create/edit/delete files from Windows. vim, here I come.
+            * https://askubuntu.com/questions/759880/where-is-the-ubuntu-file-system-root-directory-in-windows-subsystem-for-linux-an    
     * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
     * `cd usdr-gost/`  
 
