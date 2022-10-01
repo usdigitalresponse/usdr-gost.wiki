@@ -25,9 +25,11 @@ Clone repository
 Set up app password for sending emails as described in https://github.com/usdigitalresponse/usdr-gost/tree/_staging  
 
 Edit .env file(s) as described in https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md
+    * ... when integrated -> https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
 * Remove any comment lines (starting with #)
 * Set NODEMAILER* variables in server\.env, e.g.,
     * `NODEMAILER_EMAIL=chrixkeith@gmail.com`
     * `NODEMAILER_EMAIL_PW=<your app password>`
-* ... when integrated -> https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
+* Share files as necessary
+    * ![image](https://user-images.githubusercontent.com/3921494/193422628-bcc8a8fa-6a00-41e0-8dd2-3fb1c4ab0016.png)
 
