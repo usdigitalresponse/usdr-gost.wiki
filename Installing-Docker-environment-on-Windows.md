@@ -13,11 +13,12 @@ Verify in PowerShell:
 * `PS C:\Users\chris\Documents\Github> docker-compose --version`  
 * `docker-compose version 1.29.2, build 5becea4c` 
 
-`cd <directory for your repository>` e.g., `cd C:\Users\chris\Documents\Github`
+Clone repository
+* `cd <directory for your repository>` e.g., `cd C:\Users\chris\Documents\Github`
+* `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 
-Follow instructions in:  
-* https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md
-    * (when integrated) https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
+Set up env files (see https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md)
+        * (when integrated) https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
 
-Changes:
+* `cd packages\client`
 * Need to copy client .env.example to .env
