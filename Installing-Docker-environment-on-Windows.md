@@ -33,3 +33,6 @@ Edit .env file(s) as described in https://github.com/usdigitalresponse/usdr-gost
 * Share files as necessary
     * ![image](https://user-images.githubusercontent.com/3921494/193422628-bcc8a8fa-6a00-41e0-8dd2-3fb1c4ab0016.png)
 * Accept firewall requests
+
+### Notes
+* After rebooting, make take minutes for Docker Desktop to come up, which indicates that the Docker daemon is running.
