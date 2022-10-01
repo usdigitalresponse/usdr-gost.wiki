@@ -22,6 +22,8 @@ Clone repository
 * `copy packages\server\.env.example packages\server\.env`
 * `copy packages\client\.env.example packages\client\.env`
 
+Set up app password for sending emails as described in https://github.com/usdigitalresponse/usdr-gost/tree/_staging  
+
 Edit .env file(s) as described in https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md
 * Remove any comment lines (starting with #)
 * Set NODEMAILER* variables in server\.env, e.g.,
