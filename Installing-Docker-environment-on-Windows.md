@@ -13,11 +13,11 @@ Verify in PowerShell:
 * `PS C:\Users\chris\Documents\Github> docker-compose --version`  
 * `docker-compose version 1.29.2, build 5becea4c` 
 
-Clone repository
+Clone repository:  
 * `cd <directory for your repository>` e.g., `cd C:\Users\chris\Documents\Github`
 * `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 
-
+Set up .env files:  
 * `cd .\usdr-gost\`
 * `copy packages\server\.env.example packages\server\.env`
 * `copy packages\client\.env.example packages\client\.env`
@@ -32,4 +32,4 @@ Edit .env file(s) as described in https://github.com/usdigitalresponse/usdr-gost
     * `NODEMAILER_EMAIL_PW=<your app password>`
 * Share files as necessary
     * ![image](https://user-images.githubusercontent.com/3921494/193422628-bcc8a8fa-6a00-41e0-8dd2-3fb1c4ab0016.png)
-
+* Accept firewall requests
