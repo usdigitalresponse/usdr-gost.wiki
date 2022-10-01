@@ -22,6 +22,6 @@ Clone repository
 * `copy packages\server\.env.example packages\server\.env`
 * `copy packages\client\.env.example packages\client\.env`
 
-Edit env file(s) as described in https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md
+Edit .env file(s) as described in https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md
 * when integrated -> https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
 
