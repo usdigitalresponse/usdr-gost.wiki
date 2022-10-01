@@ -13,7 +13,7 @@ Verify in PowerShell:
 * `PS C:\Users\chris\Documents\Github> docker-compose --version`  
 * `docker-compose version 1.29.2, build 5becea4c` 
 
-cd <directory for your repository> e.g., `cd C:\Users\chris\Documents\Github`
+`cd <directory for your repository>` e.g., `cd C:\Users\chris\Documents\Github`
 
 Follow instructions in:  
 * https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md
