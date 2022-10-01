@@ -24,7 +24,7 @@ Clone repository
 
 Edit .env file(s) as described in https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md
 * Remove any comment lines (starting with #)
-* Set NODEMAILER* variables, e.g.,
+* Set NODEMAILER* variables in server\.env, e.g.,
     * `NODEMAILER_EMAIL=chrixkeith@gmail.com`
     * `NODEMAILER_EMAIL_PW=<your app password>`
 * ... when integrated -> https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
