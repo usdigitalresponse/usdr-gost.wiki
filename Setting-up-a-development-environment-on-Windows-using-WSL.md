@@ -1,3 +1,5 @@
+### Use the [Docker instructions instead](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-development-environment-in-Docker-on-Windows)
+
 *Requires:* git command line  
 *Takes:* A few hours *(longer if you have to debug and fix anything)*  
 *Last verified:* 2022.Sep.12
