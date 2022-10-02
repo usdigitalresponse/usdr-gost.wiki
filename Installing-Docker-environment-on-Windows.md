@@ -24,15 +24,17 @@ Set up .env files:
 
 Set up app password for sending emails as described in https://github.com/usdigitalresponse/usdr-gost/tree/_staging  
 
-Edit .env file(s) as described in https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md
-    * ... when integrated -> https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
+Edit .env file(s) as described in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md)  
+* ... when integrated -> https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
 * Remove any comment lines (starting with #)
 * Set NODEMAILER* variables in server\.env, e.g.,
     * `NODEMAILER_EMAIL=chrixkeith@gmail.com`
     * `NODEMAILER_EMAIL_PW=<your app password>`
+
+Follow instructions in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md) in the __Setup__, __Seed___ and __Run tests__ sections  
 * Share files as necessary
     * ![image](https://user-images.githubusercontent.com/3921494/193422628-bcc8a8fa-6a00-41e0-8dd2-3fb1c4ab0016.png)
-* Accept firewall requests
+* Accept any open firewall requests
 
 ### Notes
-* After rebooting, run the Docker Desktop to start the Docker daemon.
+* After rebooting, you might have to run the Docker Desktop to start the Docker daemon.
