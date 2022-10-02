@@ -38,7 +38,7 @@ Follow instructions in the [Docker README.md](https://github.com/usdigitalrespon
 
 Add yourself as a user
 * Run bash in Docker container
-* `docker compose exec postgres bash`
+    * `docker compose exec postgres bash`
 * `psql -u postgres` (password from docker-compose.yml)   
     * `\c usdr_grants;`
     * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
