@@ -17,12 +17,12 @@ Clone repository:
 * `cd <directory for your repository>` e.g., `cd C:\Users\chris\Documents\Github`
 * `git clone https://github.com/usdigitalresponse/usdr-gost.git`
 
+Set up app password for sending emails as described in https://github.com/usdigitalresponse/usdr-gost/tree/_staging  
+
 Set up .env files:  
 * `cd .\usdr-gost\`
 * `copy packages\server\.env.example packages\server\.env`
 * `copy packages\client\.env.example packages\client\.env`
-
-Set up app password for sending emails as described in https://github.com/usdigitalresponse/usdr-gost/tree/_staging  
 
 Edit .env file(s) as described in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md)  
 * ... when integrated -> https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
