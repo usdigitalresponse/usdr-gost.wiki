@@ -1,5 +1,3 @@
-### Not fully verified yet
-
 Install Docker Desktop for Windows
 * https://docs.docker.com/desktop/install/windows-install/ 
     * ... might want to read the system requirements ... 
