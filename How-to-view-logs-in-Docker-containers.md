@@ -1,1 +1,1 @@
-docker compose logs <servicename>
+docker compose logs -t -f app
