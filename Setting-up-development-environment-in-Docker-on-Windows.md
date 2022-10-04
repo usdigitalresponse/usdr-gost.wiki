@@ -22,14 +22,13 @@ Set up .env files:
 * `copy packages\server\.env.example packages\server\.env`
 * `copy packages\client\.env.example packages\client\.env`
 
-Edit .env file(s) as described in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md)  
-* ... when integrated -> https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md  
+Edit .env file(s) as described in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md)  
 * Remove any comment lines (starting with #)
 * Set NODEMAILER* variables in server\.env, e.g.,
     * `NODEMAILER_EMAIL=chrixkeith@gmail.com`
     * `NODEMAILER_EMAIL_PW=<your app password>`
 
-Follow instructions in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/426-docker/docker/README.md) in the __Setup__, __Seed___ and __Run tests__ sections  
+Follow instructions in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md) in the __Setup__, __Seed___ and __Run tests__ sections  
 * Share files as necessary
     * ![image](https://user-images.githubusercontent.com/3921494/193422628-bcc8a8fa-6a00-41e0-8dd2-3fb1c4ab0016.png)
 * Accept any requests to open ports in your firewall
