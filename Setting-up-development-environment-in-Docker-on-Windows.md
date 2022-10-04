@@ -9,7 +9,7 @@ Install Docker Desktop for Windows
 * Run Docker Desktop and accept license.
   
 Verify in Ubuntu terminal:  
-* `chris@2018-ck-nuc:/mnt/c/Users/chris/Documents/Github$ docker --version`
+* `chris@2018-ck-nuc:~/github/usdr-gost$ docker --version`
 * `Docker version 20.10.17, build 100c701` 
 
 Clone repository:  
