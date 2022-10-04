@@ -51,7 +51,7 @@ Add yourself as a user
     * `exit`
 
 Verify that you can get to the login page and login
-* Browser: `localhost:8080`
+* http://localhost:8080
 
 ### Notes
 * After rebooting, you might have to run the Docker Desktop to start the Docker daemon (or add it to your startup as described [here](https://support.microsoft.com/en-us/windows/add-an-app-to-run-automatically-at-startup-in-windows-10-150da165-dcd9-7230-517b-cf3c295d89dd)).
