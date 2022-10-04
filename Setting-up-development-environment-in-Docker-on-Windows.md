@@ -34,7 +34,7 @@ Follow instructions in the [Docker README.md](https://github.com/usdigitalrespon
 * Accept any requests to open ports in your firewall
 
 Run test suites:
-* ... to come when they work ...
+* __to come when they work__
 
 Add yourself as a user
 * Run bash in Docker container
