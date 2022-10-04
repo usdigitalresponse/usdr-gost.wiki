@@ -28,10 +28,13 @@ Edit .env file(s) as described in the [Docker README.md](https://github.com/usdi
     * `NODEMAILER_EMAIL=chrixkeith@gmail.com`
     * `NODEMAILER_EMAIL_PW=<your app password>`
 
-Follow instructions in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md) in the __Setup__, __Seed___ and __Run tests__ sections  
+Follow instructions in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md) in the __Setup__ and __Seed___ sections  
 * Share files as necessary
     * ![image](https://user-images.githubusercontent.com/3921494/193422628-bcc8a8fa-6a00-41e0-8dd2-3fb1c4ab0016.png)
 * Accept any requests to open ports in your firewall
+
+Run test suites:
+* ... to come when they work ...
 
 Add yourself as a user
 * Run bash in Docker container
