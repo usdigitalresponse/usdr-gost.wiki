@@ -1,4 +1,5 @@
-### Still in progress...
+Requires: *Some Linux command line knowledge*  
+Takes: *An hour or so (unless you hit errors)*
 
 [Install Windows Subsystem for Linux](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)
 
