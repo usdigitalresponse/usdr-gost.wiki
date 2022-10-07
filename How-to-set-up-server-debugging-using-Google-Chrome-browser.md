@@ -1,8 +1,9 @@
 ### Run server to run with debug switch
 `yarn debug:server`
 
-### Reduce noise in the server console (`../server.env.sh` file)
-![image](https://user-images.githubusercontent.com/3921494/188327174-789ef277-c73c-4198-b8e0-3242399dc11c.png)
+### If you want to reduce noise in the server console (`server/.env` file).
+![image](https://user-images.githubusercontent.com/3921494/188327174-789ef277-c73c-4198-b8e0-3242399dc11c.png)  
+This will, however, not propagate grants from grants.gov.
 
 ### Run server
 - See [setup instructions](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-native-Windows)  
