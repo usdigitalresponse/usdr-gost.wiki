@@ -46,11 +46,11 @@ Run test suites:
 Add yourself as a user
 * Run bash in Docker container
     * `docker compose exec postgres bash`
-* `psql -U postgres`
-    * password from [docker-compose.yml](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker-compose.yml)   
-    * `\c usdr_grants;`
-    * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
-    * `exit`
+    * `export PGPASSWORD=password123`
+    * `psql -U postgres`
+        * `\c usdr_grants;`
+        * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
+        * `\q`
 
 Verify that you can get to the login page and login
 * http://localhost:8080
