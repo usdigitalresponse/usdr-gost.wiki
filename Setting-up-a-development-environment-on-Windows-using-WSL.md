@@ -1,13 +1,20 @@
 * Requires: git command line 
 * Takes: An hour or two *(longer if you have to debug and fix anything)*  
-* Last verified: 2022.Sep.12
+* Last verified: TBD
 
 [Create a Windows Subsystem for Linux instance of Ubuntu](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)
 
-* In Ubuntu terminal:  
-    * `sudo apt update`  
-    * `sudo apt upgrade -y`  
-    * `exit` terminal and restart (`ubuntu`)
+In Ubuntu terminal:  
+* `sudo apt update`  
+* `sudo apt upgrade -y`  
+* `exit` terminal and restart (`ubuntu`)
+
+Setup bootstrapping environment
+* `md ~/github/` # Create parent directory for repositories 
+* `cd ~/github/`
+* `git clone https://github.com/chrisxkeith/gost-tmp.git`
+* `cd ./gost-tmp/`
+* `code .` # Install and run Visual Studio Code
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
@@ -33,8 +40,6 @@
 * git clone repository:  
     * `cd <directory to contain your repository>`, e.g, `cd ~/github/`
         * You can use a native Windows directory, but it will be MUCH slower : e.g.`cd /mnt/c/Users/chris/Documents/Github`
-        * Downside is that you shouldn't create/edit/delete files from Windows. vim, here I come.
-            * https://askubuntu.com/questions/759880/where-is-the-ubuntu-file-system-root-directory-in-windows-subsystem-for-linux-an    
     * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
     * `cd usdr-gost/`  
 
