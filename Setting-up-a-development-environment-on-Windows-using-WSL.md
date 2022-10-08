@@ -12,11 +12,11 @@ Setup bootstrapping environment
 * `code .` # Install and run Visual Studio Code
 * `exit` Ubuntu terminal
 * Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
-* [Setup git with your credentials](https://stackoverflow.com/questions/35942754/how-can-i-save-username-and-password-in-git) 
 * `md ~/github/` # Create parent directory for repositories 
 * `cd ~/github/`
 * `git clone https://github.com/chrisxkeith/gost-tmp.git`
 * `cd ./gost-tmp/`
+* The first time you commit/push, VSC will ask to setup your Github credentials.
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
