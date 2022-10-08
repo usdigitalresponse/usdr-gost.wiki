@@ -1,7 +1,7 @@
 If you have a Mac, use it. Otherwise, buckle up and be prepared to buckle down.
 
 * Takes: A couple hours *(longer if you have to debug and fix anything)*  
-* Requires: Some Linux familiarity (e.g., vim)
+* Requires: Some Linux familiarity (e.g., nano or vim)
 * Last verified: *__NOT FULLY VERIFIED__*
 
 [Create a Windows Subsystem for Linux instance of Ubuntu](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)
@@ -20,9 +20,9 @@ Setup bootstrapping environment
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Run https://github.com/chrisxkeith/gost-tmp/blob/main/install-postgres.sh
 * Modify localhost entry in `/etc/postgresql/`_NN_`/main/postgresql.conf` as described [here](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
-    * `sudo vim /etc/postgresql/14/main/postgresql.conf` (can't use VSC in sudo)
+    * `sudo nano /etc/postgresql/14/main/postgresql.conf` (can't use VSC in sudo)
 * In `/etc/postgresql/`_NN_`/main/pg_hba.conf`, set the IPv4 and IPv6 'METHOD' to 'trust'.
-    * `sudo vim /etc/postgresql/14/main/pg_hba.conf`
+    * `sudo nana /etc/postgresql/14/main/pg_hba.conf`
 
 ![image](https://user-images.githubusercontent.com/3921494/180821983-c0f35a6e-fd1a-496a-8189-1010620b0ac3.png)
 
