@@ -45,17 +45,20 @@ Clone repository:
 * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
 * `cd usdr-gost/`  
 
+Run bootstrap script:  
+* `../gost-tmp/bootstrap.sh`
+
 Setup your email account and app password as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)
   
-* Edit the `../server.env.sh` file as follows:  
-    * `POSTGRES_URL="postgresql://postgres:your.ubuntu.password@localhost:5432/usdr_grants"`
-    * `POSTGRES_TEST_URL="postgresql://postgres:your.ubuntu.password@localhost:5432/usdr_grants_test"`
-    * `NODEMAILER_EMAIL=your.email.account@gmail.com`
-    * `NODEMAILER_EMAIL_PW=your.app.password`
+Edit the `../server.env.sh` file as follows:  
+* `POSTGRES_URL="postgresql://postgres:your.ubuntu.password@localhost:5432/usdr_grants"`
+* `POSTGRES_TEST_URL="postgresql://postgres:your.ubuntu.password@localhost:5432/usdr_grants_test"`
+* `NODEMAILER_EMAIL=your.email.account@gmail.com`
+* `NODEMAILER_EMAIL_PW=your.app.password`
 
-* Add the following to ~/.bashrc (`vim ~/.bashrc`):  
-    * `cd ~/github/` # (replace with your path)  
-    * TODO : `export $(cat ./server.env.sh)`  
+Add the following to ~/.bashrc (`vim ~/.bashrc`):  
+* `cd ~/github/` # (replace with your path)  
+* TODO : `export $(cat ./server.env.sh)`  
 
 Restart Ubuntu terminal.  
 `sudo service postgresql start`
