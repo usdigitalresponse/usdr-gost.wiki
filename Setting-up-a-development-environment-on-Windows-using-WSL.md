@@ -1,8 +1,6 @@
-### Use the [Docker instructions instead](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-development-environment-in-Docker-on-Windows)
-
-*Requires:* git command line  
-*Takes:* A few hours *(longer if you have to debug and fix anything)*  
-*Last verified:* 2022.Sep.12
+* Requires: *git command line* 
+* Takes: *An hour or two *(longer if you have to debug and fix anything)*  
+* Last verified: *2022.Sep.12*
 
 [Create a Windows Subsystem for Linux instance of Ubuntu](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)
 
