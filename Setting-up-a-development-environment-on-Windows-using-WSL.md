@@ -7,7 +7,6 @@ In Ubuntu terminal:
 * `sudo apt update`  
 * `sudo apt upgrade -y`  
 * `exit` terminal and restart (`ubuntu`)
-* [Setup git with your credentials](https://www.maketecheasier.com/setup-git-username-email/) 
 
 Setup bootstrapping environment
 * `md ~/github/` # Create parent directory for repositories 
@@ -15,6 +14,7 @@ Setup bootstrapping environment
 * `git clone https://github.com/chrisxkeith/gost-tmp.git`
 * `cd ./gost-tmp/`
 * `code .` # Install and run Visual Studio Code
+* [Setup git with your credentials](https://www.maketecheasier.com/setup-git-username-email/) 
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
