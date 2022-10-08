@@ -9,14 +9,14 @@ In Ubuntu terminal:
 * `exit` terminal and restart (`ubuntu`)
 
 Setup bootstrapping environment
-* `md ~/github/` # Create parent directory for repositories 
-* `cd ~/github/`
-* `git clone https://github.com/chrisxkeith/gost-tmp.git`
-* `cd ./gost-tmp/`
 * `code .` # Install and run Visual Studio Code
-* [Setup git with your credentials](https://stackoverflow.com/questions/35942754/how-can-i-save-username-and-password-in-git) 
 * `exit` Ubuntu terminal
 * Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
+* [Setup git with your credentials](https://stackoverflow.com/questions/35942754/how-can-i-save-username-and-password-in-git) 
+* `git clone https://github.com/chrisxkeith/gost-tmp.git`
+* `cd ./gost-tmp/`
+* `md ~/github/` # Create parent directory for repositories 
+* `cd ~/github/`
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
