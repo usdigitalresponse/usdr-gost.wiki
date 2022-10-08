@@ -1,5 +1,5 @@
 * Takes: A couple hours *(longer if you have to debug and fix anything)*  
-* Last verified: TBD
+* Last verified: *__NOT VERIFIED__*
 
 [Create a Windows Subsystem for Linux instance of Ubuntu](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)
 
@@ -40,7 +40,7 @@ Setup bootstrapping environment
     * `exit`
 
 Clone repository:  
-* `cd ~/github/``
+* `cd ~/github/`
 * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
 * `cd usdr-gost/`  
 
