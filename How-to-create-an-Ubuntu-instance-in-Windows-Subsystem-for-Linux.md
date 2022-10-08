@@ -9,4 +9,4 @@ Create a Windows Subsystem for Linux instance of Ubuntu:
 * Save your password in a password manager, e.g., [1Password](https://1password.com/)
 * [Make copy/paste easier](https://codetryout.com/wsl-enable-ctrl-c-and-v/)
     * Set in Defaults as well as Properties
-    * *You may need to use shift-insert to paste password prompts.*
+    * *You may still need to use shift-insert to paste password prompts.*
