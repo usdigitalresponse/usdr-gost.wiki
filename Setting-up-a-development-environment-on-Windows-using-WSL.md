@@ -1,3 +1,5 @@
+If you have a Mac, use it. Otherwise, buckle up and be prepared to buckle down.
+
 * Takes: A couple hours *(longer if you have to debug and fix anything)*  
 * Last verified: *__NOT VERIFIED__*
 
