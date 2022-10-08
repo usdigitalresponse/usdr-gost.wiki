@@ -12,7 +12,7 @@ Setup bootstrapping environment
 * `code .` # Install and run Visual Studio Code
 * `exit` Ubuntu terminal
 * Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
-* `md ~/github/` # Create parent directory for repositories 
+* `mkdir ~/github/` # Create parent directory for repositories 
 * `cd ~/github/`
 * `git clone https://github.com/chrisxkeith/gost-tmp.git`
 * `cd ./gost-tmp/`
