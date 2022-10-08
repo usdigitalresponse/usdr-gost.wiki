@@ -16,7 +16,6 @@ Setup bootstrapping environment
 * `code .` # Install and run Visual Studio Code
 * `exit` Ubuntu terminal
 * Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
-* Note: The first time you commit/push, VSC will ask to setup your Github credentials.
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
@@ -38,6 +37,9 @@ Setup bootstrapping environment
     * `\c usdr_grants;`
     * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
     * `exit`
+
+Setup Github credentials
+* TBD *?The first time you commit/push, VSC will ask to setup your Github credentials.*
 
 Clone repository:  
 * `cd ~/github/`
