@@ -36,7 +36,7 @@ Setup bootstrapping environment
         * `CREATE DATABASE usdr_grants;`  
         * `CREATE DATABASE usdr_grants_test;`   
 
-Setup Github credentials *Currently have to:*
+Setup Github credentials *(currently I have to:)*
 * Go to an Ubuntu window outside of VSC
 * For a 'push', enter your Github user name and token when prompted
 
@@ -92,5 +92,6 @@ Restart Ubuntu terminal.
 
 * Browser: `localhost:8080`
 
-* Notes
-    * You will have to `sudo service postgresql start` after rebooting your machine, but not if you shutdown and reopen Ubuntu terminal(s).
+Notes
+* You will have to `sudo service postgresql start` after rebooting your machine, but not if you shutdown and reopen Ubuntu terminal(s).
+* chris.keith@gmail.com for questions
