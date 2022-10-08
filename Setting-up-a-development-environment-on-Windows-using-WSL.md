@@ -20,7 +20,8 @@ Setup bootstrapping environment
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
 * Modify `/etc/postgresql/`_NN_`/main/postgresql.conf` as described
-    * `sudo vim /etc/postgresql/14/main/postgresql.conf`  
+    * `sudo vim /etc/postgresql/14/main/postgresql.conf` 
+    * ? `sudo "/mnt/c/Program Files/Microsoft VS Code/bin/code" .` 
 * In `/etc/postgresql/`_NN_`/main/pg_hba.conf`, set the IPv4 and IPv6 'METHOD' to 'trust'.
     * `sudo vim /etc/postgresql/14/main/pg_hba.conf`
 
