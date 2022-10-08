@@ -14,8 +14,6 @@ Setup bootstrapping environment
 * `git clone https://github.com/chrisxkeith/gost-tmp.git`
 * `cd ./gost-tmp/`
 * `code .` # Install and run Visual Studio Code
-* `exit` Ubuntu terminal
-* Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
@@ -27,6 +25,9 @@ Setup bootstrapping environment
 ![image](https://user-images.githubusercontent.com/3921494/180821983-c0f35a6e-fd1a-496a-8189-1010620b0ac3.png)
 
 * `sudo service postgresql start`
+
+* `exit` Ubuntu terminal
+* Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
 
 * Using `psql`, create databases:  
     * `sudo -u postgres psql`  
