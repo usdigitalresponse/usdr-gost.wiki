@@ -57,8 +57,8 @@ Edit the `packages/server/.env` file as follows:
 * `NODEMAILER_EMAIL_PW=your.app.password`
 
 Add the following to ~/.bashrc (`vim ~/.bashrc`):  
-* `cd ~/github/` # (replace with your path)  
-* TODO : `export $(cat ./server.env.sh)`  
+* `cd ~/github/usdr-gost` # (replace with your path)  
+* `export $(cat packages/server/.env)`  
 
 Restart Ubuntu terminal.  
 `sudo service postgresql start`
