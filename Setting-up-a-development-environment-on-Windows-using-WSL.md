@@ -36,9 +36,9 @@ Setup bootstrapping environment
         * `CREATE DATABASE usdr_grants;`  
         * `CREATE DATABASE usdr_grants_test;`   
 
-Setup Github credentials *Currently have to"*
+Setup Github credentials *Currently have to:*
 * Go to an Ubuntu window outside of VSC
-* for a 'push', enter your Github user name and token when prompted
+* For a 'push', enter your Github user name and token when prompted
 
 Clone repository:  
 * `cd ~/github/`
