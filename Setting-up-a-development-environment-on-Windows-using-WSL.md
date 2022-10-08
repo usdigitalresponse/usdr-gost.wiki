@@ -16,7 +16,7 @@ Setup bootstrapping environment
 * `code .` # Install and run Visual Studio Code
 * [Setup git with your credentials](https://stackoverflow.com/questions/35942754/how-can-i-save-username-and-password-in-git) 
 * `exit` Ubuntu terminal
-* Open Ubuntu terminal in VSC
+* Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
