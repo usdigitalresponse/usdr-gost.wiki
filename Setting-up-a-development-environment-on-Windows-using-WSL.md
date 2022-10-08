@@ -7,7 +7,7 @@ In Ubuntu terminal:
 * `sudo apt update`  
 * `sudo apt upgrade -y`  
 * `exit` terminal and restart (`ubuntu`)
-* Setup git with your credentials (link to come) 
+* [Setup git with your credentials](https://www.maketecheasier.com/setup-git-username-email/) 
 
 Setup bootstrapping environment
 * `md ~/github/` # Create parent directory for repositories 
