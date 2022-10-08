@@ -1,7 +1,7 @@
 If you have a Mac, use it. Otherwise, buckle up and be prepared to buckle down.
 
 * Takes: A couple hours *(longer if you have to debug and fix anything)*  
-* Requires: Some Linux familiarity (e.g., nano or vim)
+* Requires: Some Linux command line familiarity and nano or vim editors
 * Last verified: *__NOT FULLY VERIFIED__*
 
 [Create a Windows Subsystem for Linux instance of Ubuntu](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)
