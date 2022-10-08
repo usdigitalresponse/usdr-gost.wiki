@@ -36,20 +36,16 @@ Setup bootstrapping environment
         * `CREATE DATABASE usdr_grants;`  
         * `CREATE DATABASE usdr_grants_test;`   
 
-* Add yourself as a user
-    * `\c usdr_grants;`
-    * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
-    * `exit`
-
 Setup Github credentials
-* TBD *?The first time you commit/push, VSC will ask to setup your Github credentials.*
+* TBD
 
 Clone repository:  
 * `cd ~/github/`
 * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
 * `cd usdr-gost/`  
 
-Setup your email account and app password as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)  
+Setup your email account and app password as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)
+  
 * Edit the `../server.env.sh` file as follows:  
     * `POSTGRES_URL="postgresql://postgres:your.ubuntu.password@localhost:5432/usdr_grants"`
     * `POSTGRES_TEST_URL="postgresql://postgres:your.ubuntu.password@localhost:5432/usdr_grants_test"`
@@ -57,8 +53,8 @@ Setup your email account and app password as described in the [Readme.MD](https:
     * `NODEMAILER_EMAIL_PW=your.app.password`
 
 * Add the following to ~/.bashrc (`vim ~/.bashrc`):  
-    * `cd /mnt/c/Users/chris/Documents/Github/` # (replace with your path)  
-    * `export $(cat ./server.env.sh)`  
+    * `cd ~/github/` # (replace with your path)  
+    * TODO : `export $(cat ./server.env.sh)`  
 
 Restart Ubuntu terminal.  
 `sudo service postgresql start`
@@ -76,6 +72,11 @@ Restart Ubuntu terminal.
     * `cd ../client`
     * `yarn test`
     * ... `Done in 12.53s.`
+
+* Add yourself as a user
+    * `\c usdr_grants;`
+    * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
+    * `exit`
 
 * Run the backend server
     * `cd ../..`
