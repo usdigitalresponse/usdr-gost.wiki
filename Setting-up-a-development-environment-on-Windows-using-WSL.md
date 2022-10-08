@@ -37,20 +37,10 @@ Setup bootstrapping environment
     * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
     * `exit`
 
-* git clone repository:  
-    * `cd <directory to contain your repository>`, e.g, `cd ~/github/`
-        * You can use a native Windows directory, but it will be MUCH slower : e.g.`cd /mnt/c/Users/chris/Documents/Github`
-    * `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
-    * `cd usdr-gost/`  
-
-* Create a shell script “bootstrap.sh” containing [this](https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh).  
-    * Use vim editor to get line endings correct.
-    * _(to be pushed to USDR github when it works)_  
- 
-* Make it executable and run it:  
-    * `chmod a+x ./bootstrap.sh`  
-    * `time ./bootstrap.sh`  
-    * *(Took `real    14m49.897s` on my system.)*
+Clone repository:  
+* `cd ~/github/``
+* `git clone https://github.com/usdigitalresponse/usdr-gost.git`     
+* `cd usdr-gost/`  
 
 Setup your email account and app password as described in the [Readme.MD](https://github.com/usdigitalresponse/usdr-gost)  
 * Edit the `../server.env.sh` file as follows:  
