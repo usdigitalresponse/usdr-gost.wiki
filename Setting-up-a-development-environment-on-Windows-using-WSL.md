@@ -1,4 +1,3 @@
-* Requires: git command line 
 * Takes: An hour or two *(longer if you have to debug and fix anything)*  
 * Last verified: TBD
 
@@ -8,6 +7,7 @@ In Ubuntu terminal:
 * `sudo apt update`  
 * `sudo apt upgrade -y`  
 * `exit` terminal and restart (`ubuntu`)
+* Setup git with your credentials (link to come) 
 
 Setup bootstrapping environment
 * `md ~/github/` # Create parent directory for repositories 
