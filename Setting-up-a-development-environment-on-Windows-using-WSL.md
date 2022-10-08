@@ -14,7 +14,7 @@ Setup bootstrapping environment
 * `git clone https://github.com/chrisxkeith/gost-tmp.git`
 * `cd ./gost-tmp/`
 * `code .` # Install and run Visual Studio Code
-* [Setup git with your credentials](https://www.maketecheasier.com/setup-git-username-email/) 
+* [Setup git with your credentials](https://stackoverflow.com/questions/35942754/how-can-i-save-username-and-password-in-git) 
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
