@@ -9,13 +9,13 @@ In Ubuntu terminal:
 * `exit` terminal and restart (`ubuntu`)
 
 Setup bootstrapping environment
-* `code .` # Install and run Visual Studio Code
-* `exit` Ubuntu terminal
-* Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
 * `mkdir ~/github/` # Create parent directory for repositories 
 * `cd ~/github/`
 * `git clone https://github.com/chrisxkeith/gost-tmp.git`
 * `cd ./gost-tmp/`
+* `code .` # Install and run Visual Studio Code
+* `exit` Ubuntu terminal
+* Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
 * Note: The first time you commit/push, VSC will ask to setup your Github credentials.
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
