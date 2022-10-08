@@ -16,7 +16,7 @@ Setup bootstrapping environment
 * `cd ~/github/`
 * `git clone https://github.com/chrisxkeith/gost-tmp.git`
 * `cd ./gost-tmp/`
-* The first time you commit/push, VSC will ask to setup your Github credentials.
+* Note: The first time you commit/push, VSC will ask to setup your Github credentials.
 
 [Install Postgres and start it](https://www.cybertec-postgresql.com/en/postgresql-on-wsl2-for-windows-install-and-setup/)
 * Execute commands up to and including `sudo service postgresql status`
