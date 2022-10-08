@@ -30,7 +30,7 @@ Setup bootstrapping environment
 * `exit` Ubuntu terminal
 * Open Ubuntu terminal in VSC (`Terminal` -> `New Terminal`)
     * `sudo service postgresql start`
-    * `export PGPASSWORD=*your Ubuntu password`
+    * `export PGPASSWORD=your.Ubuntu.password`
     * Using `psql`, create databases:  
     * `sudo -u postgres psql`  
         * `CREATE DATABASE usdr_grants;`  
