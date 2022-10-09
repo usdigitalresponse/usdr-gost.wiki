@@ -1,5 +1,3 @@
-If you have a Mac, use it. Otherwise, buckle up and be prepared to buckle down.
-
 * Takes: A couple hours *(longer if you have to debug and fix anything)*  
 * Requires: Some Linux command line familiarity and nano or vim editors
 * Last verified: *__NOT FULLY VERIFIED__*
