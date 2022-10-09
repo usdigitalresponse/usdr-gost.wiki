@@ -1,3 +1,5 @@
+### Not working yet
+
 Run server to run with debug switch
 * `yarn debug:server`
 * ![image](https://user-images.githubusercontent.com/3921494/188325753-4b5a8663-8269-42d9-ae7f-0776469521f8.png)
