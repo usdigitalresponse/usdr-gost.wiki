@@ -11,7 +11,13 @@ Allow Chrome to access your filesystem
 * Click "Allow" in banner at top of window (do for each folder)
 * ![image](https://user-images.githubusercontent.com/3921494/188328142-5b2e21fa-2f95-40b1-a0eb-811b6e3b1159.png)
 
-Debug
+Add debugger statement where you want to stop
+* pic to come
+You should see a server reload
+* pic to come
+
+***
+__TODO:__ Debug
 * Ctrl-P to open file
 * Click on line number to set breakpoint
 * ![image](https://user-images.githubusercontent.com/3921494/188327935-26e1cc81-d446-491d-858f-08786c1168f3.png)
