@@ -76,7 +76,8 @@ Restart Ubuntu terminal.
     * `yarn test`
     * ... `Done in 12.53s.`
 
-* Add yourself as a user
+Add yourself as a user
+* `sudo -u postgres psql`  
     * `\c usdr_grants;`
     * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
     * `exit`
