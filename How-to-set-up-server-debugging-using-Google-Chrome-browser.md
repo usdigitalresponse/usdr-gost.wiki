@@ -13,6 +13,7 @@ Allow Chrome to access your filesystem
 
 Add debugger statement where you want to stop
 * pic to come
+
 You should see a server reload
 * pic to come
 
