@@ -83,7 +83,7 @@ Add yourself as a user
     * `exit`
 
 * Run the backend server
-    * `cd ../..`
+    * `cd ~/github/usdr-gost/`
     * `yarn start:server`
     * Wait for the `App running on port 3000!` message.
 
