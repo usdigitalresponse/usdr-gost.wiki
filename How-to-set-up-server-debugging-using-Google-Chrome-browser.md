@@ -1,8 +1,5 @@
 Run server to run with debug switch
 * `yarn debug:server`
-
-Run server
-* See [setup instructions](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-a-development-environment-on-native-Windows)  
 * ![image](https://user-images.githubusercontent.com/3921494/188325753-4b5a8663-8269-42d9-ae7f-0776469521f8.png)
 
 Connect
