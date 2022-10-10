@@ -1,6 +1,6 @@
 `sudo nano /var/log/postgresql/postgresql-14-main.log`
 
-Add:
+Add:  
 ![image](https://user-images.githubusercontent.com/3921494/194920399-f83159e0-9904-46d4-ba5c-401dedd97855.png)
 
 `chris@2018-ck-nuc:~/github/usdr-gost$ sudo service postgresql stop`  
