@@ -14,8 +14,8 @@ Verify in Ubuntu terminal:
 * `$ docker --version`
 * `Docker version 20.10.17, build 100c701` 
 
-* Install (and run) Visual Studio Code:
-    * `code .`
+Install (and run) Visual Studio Code:
+* `code .`
 
 Clone repository:  
 * `cd <directory for your repository>` e.g., `cd ~/github`
