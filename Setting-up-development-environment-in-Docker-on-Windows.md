@@ -14,6 +14,9 @@ Verify in Ubuntu terminal:
 * `$ docker --version`
 * `Docker version 20.10.17, build 100c701` 
 
+* Install (and run) Visual Studio Code:
+    * `code .`
+
 Clone repository:  
 * `cd <directory for your repository>` e.g., `cd ~/github`
 * `git clone https://github.com/usdigitalresponse/usdr-gost.git`
@@ -24,10 +27,6 @@ Set up .env files:
 * `cd usdr-gost/`
 * `cp packages/server/.env.example packages/server/.env`
 * `cp packages/client/.env.example packages/client/.env`
-
-* Run Visual Studio Code:
-    * `cd usdr-gost/`
-    * `code .`
 
 Edit .env file(s) as described in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md)  
 * Remove any comment lines (starting with #)
