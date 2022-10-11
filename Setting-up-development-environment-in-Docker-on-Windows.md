@@ -5,7 +5,7 @@ Takes: *An hour or two depending on your machine and network connection (unless 
 
 Install Docker Desktop for Windows
 * https://docs.docker.com/desktop/install/windows-install/ 
-    * ... might want to read the system requirements ... 
+    * *Might want to read the system requirements* 
 * Take defaults
 * Reboot
 * Run Docker Desktop and accept license.
