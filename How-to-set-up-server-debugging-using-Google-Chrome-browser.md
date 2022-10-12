@@ -15,6 +15,8 @@ Open a file
 * ![image](https://user-images.githubusercontent.com/3921494/194777068-7cdd7b8b-dec2-4108-8c3d-0e6386bbda5d.png)
 * ![image](https://user-images.githubusercontent.com/3921494/194777122-22eb1283-55c1-484d-9615-f0a9736e026a.png)
 * ![image](https://user-images.githubusercontent.com/3921494/194777177-09f8ebf3-5e76-4951-ba13-9b6d3f8649a2.png)
+* Path for files in Docker container
+* ![image](https://user-images.githubusercontent.com/3921494/195392732-4f4d8800-8758-4a80-a6f3-1d87a1e212fe.png)
 
 Debug
 * Click on line number to set breakpoint
