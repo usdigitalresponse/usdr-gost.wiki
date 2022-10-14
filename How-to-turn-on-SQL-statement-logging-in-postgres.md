@@ -1,4 +1,4 @@
-`sudo nano /var/log/postgresql/postgresql-14-main.log`
+`sudo nano /etc/postgresql/14/main/postgresql.conf`
 
 Add:  
 ![image](https://user-images.githubusercontent.com/3921494/194920399-f83159e0-9904-46d4-ba5c-401dedd97855.png)
