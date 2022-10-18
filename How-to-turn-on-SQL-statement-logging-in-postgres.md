@@ -3,6 +3,7 @@
 Using knex
 * Add `DEBUG=knex:query` to the `packages/server/.env` file  
 * Run `docker compose up -d` to reload the changes
+* Run `docker compose logs app -f -t` to see the log
 
 Using postgres (*not verified*)
 * Modify `docker-compose.yml` so that the `services.postgres.environment` array contains the following new entry: `- POSTGRESQL_PGAUDIT_LOG: all`
