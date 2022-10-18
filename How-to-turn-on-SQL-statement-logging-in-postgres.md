@@ -1,6 +1,6 @@
 ### Docker
 
-Add `DEBUG=knex:query` to the `packages/server/.env` file
+Add `DEBUG=knex:query` to the `packages/server/.env` file  
 Run `docker compose up -d` to reload the changes
 
 ### WSL / Ubuntu
