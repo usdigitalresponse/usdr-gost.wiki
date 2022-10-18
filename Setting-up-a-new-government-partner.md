@@ -10,3 +10,5 @@
 
 1. Access the shell of the production environment.
 2. `yarn create_tenant`
+  a. Note: make the administrator `grants.dev+[tenant]@usdigitalresponse.org`
+3. Add the requesting user via UI afterwards.
