@@ -1,3 +1,10 @@
+### Docker
+
+Add `DEBUG=knex:query` to the `packages/server/.env` file
+Run `docker compose up -d` to reload the changes
+
+### WSL / Ubuntu
+
 `sudo nano /etc/postgresql/14/main/postgresql.conf`
 
 Add:  
