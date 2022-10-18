@@ -1,7 +1,14 @@
 ### Docker
 
-Add `DEBUG=knex:query` to the `packages/server/.env` file  
-Run `docker compose up -d` to reload the changes
+Using knex
+* Add `DEBUG=knex:query` to the `packages/server/.env` file  
+* Run `docker compose up -d` to reload the changes
+
+Using postgres (*not verified*)
+* Modify `docker-compose.yml` so that the `services.postgres.environment` array contains the following new entry: `- POSTGRESQL_PGAUDIT_LOG: all`
+* Run `docker compose up -d` to reload Postgres container
+* Run `docker compose logs postgres -f -t`
+* Hit the "Browse Grants" tab to verify that the SQL statements are being logged
 
 ### WSL / Ubuntu
 
