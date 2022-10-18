@@ -24,4 +24,6 @@ Add:
  `* Starting PostgreSQL 14 database server                                                                      [ OK ]`  
 `chris@2018-ck-nuc:~/github/usdr-gost$`
 
+`sudo nano /etc/postgresql/14/where_are_the_log_files?`
+
 Reference: https://stackoverflow.com/questions/722221/how-to-log-postgresql-queries 
