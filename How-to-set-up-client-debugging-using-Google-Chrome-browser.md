@@ -16,5 +16,5 @@ I try the files with different numeric 'extensions' until I find the right one.
 
 ![image](https://user-images.githubusercontent.com/3921494/191626292-dbd7f2c4-9a37-4ea3-9d7a-db3ee14750d4.png)
 ***
-Can manually inserting a 'debugger' statement (which should re-load server)
+You can also manually inserting a 'debugger' statement (which should re-load server)
 ***
