@@ -1,7 +1,8 @@
-Recommend [this](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-development-environment-in-Docker-on-Windows) instead.  
+Use [this](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-development-environment-in-Docker-on-Windows) instead.  
 
 Keeping this page around for reference only.
 
+***
 Create a Windows Subsystem for Linux instance of Ubuntu:
 * [Microsoft Store App](https://aka.ms/wslstore)
 * Search for Ubuntu
