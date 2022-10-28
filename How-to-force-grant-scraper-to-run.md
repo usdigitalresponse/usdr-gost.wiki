@@ -1,6 +1,8 @@
 Hit : http://localhost:3000/api/organizations/0/refresh/grants
 
-Note that asynchronous tasks are fired off, so you may have to wait minutes for a full 'refresh'.
+Note that
+* Asynchronous tasks are fired off, so you may have to wait minutes for a full 'refresh'.
+* There will be no output in the browser
 
 Example (elided) output from `docker compose logs app -f -t`: 
    
