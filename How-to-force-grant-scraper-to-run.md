@@ -2,7 +2,8 @@ Hit : http://localhost:3000/api/organizations/0/refresh/grants
 
 Note that asynchronous tasks are fired off, so you may have to wait minutes for a full 'refresh'.
 
-Example (elided) output from `docker compose logs app -f -t`:  
+Example (elided) output from `docker compose logs app -f -t`: 
+   
 `gost-app  | 2022-10-28T21:28:45.063885800Z ::ffff:172.18.0.1 - - [28/Oct/2022:21:28:45 +0000] "GET /api/organizations/0/refresh/grants HTTP/1.1" 202 -`  
 `gost-app  | 2022-10-28T21:28:46.307030800Z searching for  @ 0`  
 `gost-app  | 2022-10-28T21:29:11.383979400Z attempted to enrich grant but failed with RequestError: Client network socket disconnected before secure TLS connection was established`  
