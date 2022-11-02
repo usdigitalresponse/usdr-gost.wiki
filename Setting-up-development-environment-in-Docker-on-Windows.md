@@ -14,6 +14,7 @@ Verify in Ubuntu terminal:
 * `Docker version 20.10.17, build 100c701` 
 
 Install (and run) Visual Studio Code:
+* https://code.visualstudio.com/docs/remote/wsl
 * `code .`
 
 Follow [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
