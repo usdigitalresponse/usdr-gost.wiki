@@ -1,7 +1,11 @@
 Requires: *Some Linux command line knowledge*  
 Takes: *A few hours depending on your machine and network connection (more if you hit errors)*
 
-[Install Windows Subsystem for Linux](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)
+[Install Windows Subsystem for Linux](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)  
+
+Install Node.js
+* `sudo apt update`
+* `sudo apt install nodejs`
 
 Install Docker Desktop for Windows
 * https://docs.docker.com/desktop/install/windows-install/ 
