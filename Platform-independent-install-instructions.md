@@ -15,8 +15,8 @@ Edit .env file(s) as described in the [Docker README.md](https://github.com/usdi
     * `NODEMAILER_EMAIL=chrixkeith@gmail.com`
     * `NODEMAILER_EMAIL_PW=<your app password>`
 
-Follow instructions in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md) in the __Setup__ and __Seed__ sections  
-* Share files as necessary
+Follow instructions in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md) in the __Setup__ and __Seed__ sections (You may needed to run `docker compose exec app yarn setup` after `docker compose up -d`)  
+* Share files as necessar
     * ![image](https://user-images.githubusercontent.com/3921494/193422628-bcc8a8fa-6a00-41e0-8dd2-3fb1c4ab0016.png)
 * Accept any requests to open ports in your firewall
 
