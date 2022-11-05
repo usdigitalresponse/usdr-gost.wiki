@@ -6,6 +6,8 @@ Takes: *A few hours depending on your machine and network connection (more if yo
 Install Node.js
 * `sudo apt update`
 * `sudo apt install nodejs`
+* `sudo apt install npm`
+* `npm install`
 
 Install Docker Desktop for Windows
 * https://docs.docker.com/desktop/install/windows-install/ 
