@@ -6,15 +6,7 @@ Takes: *A few hours depending on your machine and network connection (more if yo
 Install Node.js and other infrastructure
 * `sudo apt update`
 * `sudo apt install nodejs`
-* `sudo apt install npm`
-* `npm install`
-    * _Currently fails with_ `chrisxkeith@2022-inspiron:~/Github/usdr-gost$ npm install  `
-`npm ERR! code EBADENGINE  `
-`npm ERR! engine Unsupported engine  `
-`npm ERR! engine Not compatible with your version of node/npm: cares-grant-opportunities@1.0.0  `
-`npm ERR! notsup Not compatible with your version of node/npm: cares-grant-opportunities@1.0.0  `
-`npm ERR! notsup Required: {"node":"16.14.0","yarn":">=1.22.4","npm":"please-use-yarn"}  `
-`npm ERR! notsup Actual:   {"npm":"8.5.1","node":"v12.22.9"}  `
+* `yarn ... something...`
 
 Install Docker Desktop for Windows
 * https://docs.docker.com/desktop/install/windows-install/ 
