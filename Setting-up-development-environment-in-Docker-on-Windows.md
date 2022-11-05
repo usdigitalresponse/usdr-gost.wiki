@@ -4,15 +4,7 @@ Takes: *A few hours depending on your machine and network connection (more if yo
 [Install Windows Subsystem for Linux](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)  
 
 Install Node.js and other infrastructure
-* `sudo apt update`
-* `sudo apt install nodejs`
-* `sudo apt install npm`
-* https://github.com/nvm-sh/nvm#install--update-script
-* `nvm install v16.14.0`
-* `nvm use v16.14.0`
-* `sudo npm i yarn@^1.22.4 -g`
-* `yarn run setup`
-    * _Currently fails with_ `error cares-grant-opportunities@1.0.0: The engine "node" is incompatible with this module. Expected version "16.14.0". Got "12.22.9"`
+* ??? https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh
 
 Install Docker Desktop for Windows
 * https://docs.docker.com/desktop/install/windows-install/ 
