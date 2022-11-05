@@ -6,7 +6,7 @@ Takes: *A few hours depending on your machine and network connection (more if yo
 Install Node.js and other infrastructure
 * `sudo apt update`
 * `sudo apt install nodejs`
-* `sudo apt install nvm`
+* `sudo apt install npm`
 * `nvm install v16.14.0`
 * `nvm use v16.14.0`
 * `sudo npm i yarn@^1.22.4 -g`
