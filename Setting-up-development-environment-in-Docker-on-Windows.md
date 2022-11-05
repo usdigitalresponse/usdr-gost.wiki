@@ -7,6 +7,7 @@ Install Node.js and other infrastructure
 * `sudo apt update`
 * `sudo apt install nodejs`
 * `sudo apt install npm`
+* https://github.com/nvm-sh/nvm#install--update-script
 * `nvm install v16.14.0`
 * `nvm use v16.14.0`
 * `sudo npm i yarn@^1.22.4 -g`
