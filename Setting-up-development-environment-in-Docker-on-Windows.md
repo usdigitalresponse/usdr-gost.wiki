@@ -6,7 +6,10 @@ Takes: *A few hours depending on your machine and network connection (more if yo
 Install Node.js and other infrastructure
 * `sudo apt update`
 * `sudo apt install nodejs`
-* `yarn ... something...`
+* `sudo apt install nvm`
+* `sudo npm i yarn@^1.22.4 -g`
+* `yarn run setup`
+    * _Currently fails with_ `error cares-grant-opportunities@1.0.0: The engine "node" is incompatible with this module. Expected version "16.14.0". Got "12.22.9"`
 
 Install Docker Desktop for Windows
 * https://docs.docker.com/desktop/install/windows-install/ 
