@@ -3,9 +3,6 @@ Takes: *A few hours depending on your machine and network connection (more if yo
 
 [Install Windows Subsystem for Linux](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)  
 
-Install Node.js and other infrastructure
-* ??? https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh
-
 Install Docker Desktop for Windows
 * https://docs.docker.com/desktop/install/windows-install/ 
     * *Might want to read the system requirements* 
@@ -19,6 +16,9 @@ Verify in Ubuntu terminal:
 Install (and run) Visual Studio Code:
 * https://code.visualstudio.com/docs/remote/wsl
 * `code .`
+
+Install Node.js and other infrastructure
+* ??? https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh
 
 Follow [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
 
