@@ -17,10 +17,12 @@ Install (and run) Visual Studio Code:
 * https://code.visualstudio.com/docs/remote/wsl
 * `code .`
 
-Install Node.js and other infrastructure (run _after_ `git clone` and setting up .env files)
+Run `git clone` and setting up .env files as described in [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
+
+Install Node.js and other infrastructure
 * https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh
 
-Follow [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
+Follow the rest of the [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
 
 ### Notes
 * After rebooting, you might have to run the Docker Desktop to start the Docker daemon (or add it to your startup as described [here](https://support.microsoft.com/en-us/windows/add-an-app-to-run-automatically-at-startup-in-windows-10-150da165-dcd9-7230-517b-cf3c295d89dd)).
