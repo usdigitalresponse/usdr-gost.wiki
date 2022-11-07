@@ -17,8 +17,8 @@ Install (and run) Visual Studio Code:
 * https://code.visualstudio.com/docs/remote/wsl
 * `code .`
 
-Install Node.js and other infrastructure
-* ??? https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh
+Install Node.js and other infrastructure (run _after_ `git clone` and setting up .env files)
+* https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh
 
 Follow [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
 
