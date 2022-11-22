@@ -20,4 +20,12 @@ The `dateRange` does have an effect. Increasing it increases the number of grant
 
 but the keywords and eligibilities don't seem to have any effect.
 
-It's unclear what the 'start point' number indicates, as queries at different 'start points' return varying numbers of queries, e.g.,
+It's unclear what the `startRecordNum` indicates. Queries at different 'start points' return varying numbers of queries, so it's not like getting succeeding 'pages' of a query result:  
+`gost-app  | 2022-11-22T22:34:35.499129141Z   "startRecordNum": 90,  `  
+`...  `  
+`gost-app  | 2022-11-22T22:34:44.912763353Z found 7 total results on grants.gov  `  
+`...  `  
+`gost-app  | 2022-11-22T22:34:11.967196463Z searching for  @ 80  `  
+`...  `  
+`gost-app  | 2022-11-22T22:34:34.286682316Z found 17 total results on grants.gov  `   
+
