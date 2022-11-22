@@ -16,6 +16,8 @@ JSON request is formatted as follows:
 &nbsp;&nbsp;`"sortBy": "openDate|desc"`  
 `}  `  
 
-The time interval does have an effect, but the keywords and eligibilities don't seem to have any effect.
+The `dateRange` does have an effect. Increasing it increases the number of grants that are returned.
+
+but the keywords and eligibilities don't seem to have any effect.
 
 It's unclear what the 'start point' number indicates, as queries at different 'start points' return varying numbers of queries, e.g.,
