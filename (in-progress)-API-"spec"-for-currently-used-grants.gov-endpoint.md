@@ -4,7 +4,17 @@ This endpoint is:
 * Not documented
 * Possibly not formally sanctioned
 
-JSON request is formatted as follows:
+JSON request is formatted as follows:  
+`{`  
+&nbsp;&nbsp;`"startRecordNum": 0,`  
+&nbsp;&nbsp;`"keyword": "",`  
+&nbsp;&nbsp;`"dateRange": "7",`  
+&nbsp;&nbsp;`"eligibilities": "11|20|12|13|21|22|23|02|01|05|04|06|00|25|99|07|08",`  
+&nbsp;&nbsp;`"oppNum": "",`  
+&nbsp;&nbsp;`"cfda": "",  `  
+&nbsp;&nbsp;`"oppStatuses": "posted|forecasted",`  
+&nbsp;&nbsp;`"sortBy": "openDate|desc"`  
+`}  `  
 
 The time interval does have an effect, but the keywords and eligibilities don't seem to have any effect.
 
