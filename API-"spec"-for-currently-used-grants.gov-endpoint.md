@@ -1,3 +1,5 @@
+_Determining this was done by reverse engineering._
+
 The endpoint that we call is : https://www.grants.gov/grantsws/rest/opportunities/search/.  See [this line of code](https://github.com/usdigitalresponse/usdr-gost/blob/020dd51fcdcd7e7e58496439406f4447970f4a42/packages/server/src/lib/grantsgov.js#L66).
 
 This endpoint is:
