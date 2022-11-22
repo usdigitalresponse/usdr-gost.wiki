@@ -25,6 +25,7 @@ Changing the keywords and eligibilities (visible in the UI) doesn't change the `
 `oppNum, cfda, oppStatuses` and `sortBy` are hardcoded. See [this line of code](https://github.com/usdigitalresponse/usdr-gost/blob/020dd51fcdcd7e7e58496439406f4447970f4a42/packages/server/src/lib/grantsgov.js#L128).
 
 It's unclear what the `startRecordNum` indicates. Queries with different `startRecordNum` return varying numbers of queries, so it's not like getting succeeding 'pages' of a query result:  
+  
 `gost-app  | 2022-11-22T22:34:11.967196463Z searching for  @ 80  `  
 `...  `  
 `gost-app  | 2022-11-22T22:34:34.286682316Z found 17 total results on grants.gov  `   
