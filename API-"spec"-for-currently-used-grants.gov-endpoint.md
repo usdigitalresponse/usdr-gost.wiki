@@ -31,3 +31,4 @@ It's unclear what the `startRecordNum` indicates. Queries with different `startR
 `...  `  
 `gost-app  | 2022-11-22T22:34:44.912763353Z found 7 total results on grants.gov  `  
 
+The queries are sent by a series of BatchProcessor(s). See [this line of code](https://github.com/usdigitalresponse/usdr-gost/blob/020dd51fcdcd7e7e58496439406f4447970f4a42/packages/server/src/lib/grantsgov.js#L192). They are delayed by the millisecond value in GRANTS_SCRAPER_DELAY (currently at 1000, e.g., 1 second).
