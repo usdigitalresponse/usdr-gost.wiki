@@ -18,7 +18,7 @@ JSON request is formatted as follows:
 
 The `dateRange` does have an effect. Increasing it increases the number of grants that are returned.
 
-Changing the keywords and eligibilities (visible in the UI) don't seem to have any effect. Getting 90 days of grants with no keywords created and all eligibility codes checked returned 1826 grants. Creating a 'fubar' keyword (which hid all grants in "Browse Grants") and unchecking all Eligibility Codes returnede 1830 (this was a couple hours later, so I'm guessing that 4 grants were added during that time).
+Changing the keywords and eligibilities (visible in the UI) doesn't change the `keyword `or `eligibilities` in the JSON query body.
 
 It's unclear what the `startRecordNum` indicates. Queries at different 'start points' return varying numbers of queries, so it's not like getting succeeding 'pages' of a query result:  
 `gost-app  | 2022-11-22T22:34:11.967196463Z searching for  @ 80  `  
