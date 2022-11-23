@@ -18,7 +18,7 @@ JSON request is formatted as follows:
 &nbsp;&nbsp;`"sortBy": "openDate|desc"`  
 `}  `  
 
-The `dateRange` does have an effect. Increasing it increases the number of grants that are returned.
+The `dateRange` does have an effect. Increasing it increases the number of grants that are returned. It's unclear, however, if this range applies to grant open date, grant close date, or grant last modified date.
 
 Changing the keywords and eligibilities (visible in the UI) doesn't change the `keyword `or `eligibilities` in the JSON query body.
 
