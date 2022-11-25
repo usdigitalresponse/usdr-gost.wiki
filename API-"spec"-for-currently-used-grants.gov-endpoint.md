@@ -39,3 +39,5 @@ The queries are sent by a series of BatchProcessor(s). See [this line of code](h
 There is an [isRunning](https://github.com/usdigitalresponse/usdr-gost/blob/020dd51fcdcd7e7e58496439406f4447970f4a42/packages/server/src/lib/grantscraper/index.js#L93) flag to prevent multiple series of BatchProcessors running simultaneously.
 
 If any query hits a network error, no subsequent BatchProcessors are run. Since, however, there are scrapes run every hour (on the half-hour), grants that were missed because of the network error can be picked up on the next run. I have seen EAI_AGAIN and ECONNRESET errors on my machine, but I don't know if those happen in the render.com hosting service.
+
+[Opportunity Details API](https://docs.google.com/document/d/1EAXcnq2ogazTjCQUninkYEVUBo0uMt8yeBq3wFpr1KM/edit?usp=sharing)
