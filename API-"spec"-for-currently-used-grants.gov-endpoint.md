@@ -24,8 +24,7 @@ Changing the keywords and eligibilities (visible in the UI) doesn't change the `
 
 `oppNum, cfda, oppStatuses` and `sortBy` are hardcoded. See [this line of code](https://github.com/usdigitalresponse/usdr-gost/blob/020dd51fcdcd7e7e58496439406f4447970f4a42/packages/server/src/lib/grantsgov.js#L128).
 
-It's unclear what the `startRecordNum` indicates. Queries with different `startRecordNum` return varying numbers of queries, so it's not like getting succeeding 'pages' of a query result. Note also that the same grant can come back in the result for succeeding queries, so the 'total results' will add up to more than the actual number of grants processed.
-See https://github.com/usdigitalresponse/usdr-gost/issues/636 for more info.
+It's unclear why startRecordNum increments by 10. This causes the same grant to come back in the result for multiple queries, so the 'total results' will add up to more than the actual number of grants processed. See https://github.com/usdigitalresponse/usdr-gost/issues/636 for more info.
   
 `gost-app  | 2022-11-22T22:34:11.967196463Z searching for  @ 80  `  
 `...  `  
