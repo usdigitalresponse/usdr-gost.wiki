@@ -34,6 +34,8 @@ It's unclear why startRecordNum increments by 10. This causes the same grant to 
 `...  `  
 `gost-app  | 2022-11-22T22:34:44.912763353Z found 7 total results on grants.gov  `  
 
+![image](https://user-images.githubusercontent.com/3921494/204614158-7f38c05e-f75f-45ef-8ed3-7de7fdbc013f.png)
+
 The queries are sent by a series of BatchProcessor(s). See [this line of code](https://github.com/usdigitalresponse/usdr-gost/blob/020dd51fcdcd7e7e58496439406f4447970f4a42/packages/server/src/lib/grantsgov.js#L192). They are delayed by the millisecond value in GRANTS_SCRAPER_DELAY (currently at 1000, e.g., 1 second).
 
 There is an [isRunning](https://github.com/usdigitalresponse/usdr-gost/blob/020dd51fcdcd7e7e58496439406f4447970f4a42/packages/server/src/lib/grantscraper/index.js#L93) flag to prevent multiple series of BatchProcessors running simultaneously.
