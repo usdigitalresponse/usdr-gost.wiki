@@ -1,3 +1,5 @@
+[Use Docker images instead](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions)
+
 * Takes: A couple hours *(longer if you have to debug and fix anything)*  
 * Requires: Some Linux command line familiarity and nano or vim editors
 * Last verified: *2022.Oct.12*
