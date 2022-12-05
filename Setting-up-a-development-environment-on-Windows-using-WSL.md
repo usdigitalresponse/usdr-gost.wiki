@@ -1,4 +1,4 @@
-[Use Docker images instead](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions)
+### [Use Docker images instead](https://github.com/usdigitalresponse/usdr-gost/wiki/Setting-up-development-environment-in-Docker-on-Windows)
 
 * Takes: A couple hours *(longer if you have to debug and fix anything)*  
 * Requires: Some Linux command line familiarity and nano or vim editors
