@@ -6,7 +6,7 @@ Using knex
 * Run `docker compose logs app -f -t` to see the log
 
 Using postgres (*not verified, but may show SQL parameters better than knex*)
-* Modify `docker-compose.yml` so that the `services.postgres.environment` array contains the following new entry: `- POSTGRESQL_PGAUDIT_LOG: all`
+* Modify `docker-compose.yml` so that the `services.postgres.environment` array contains the following new entry: `- POSTGRESQL_PGAUDIT_LOG=all`
 * Run `docker compose up -d` to reload Postgres container
 * Run `docker compose logs postgres -f -t`
 * Hit the "Browse Grants" tab to verify that the SQL statements are being logged
