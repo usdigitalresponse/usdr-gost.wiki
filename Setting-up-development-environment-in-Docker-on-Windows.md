@@ -21,6 +21,8 @@ Run `git clone` and setting up .env files as described in [platform-independent 
 
 Install Node.js and other infrastructure. You may need to run with `sudo`.
 * https://github.com/chrisxkeith/gost-tmp/blob/main/bootstrap.sh
+* `cd usdr-gost`
+* `time sudo ../gost-tmp/bootstrap.sh`
 
 Follow the rest of the [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
 
