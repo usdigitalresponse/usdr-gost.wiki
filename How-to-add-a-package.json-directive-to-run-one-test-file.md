@@ -2,4 +2,6 @@
 
 In the scripts section:
 
-    "test:c": "NODE_ENV=test SUPPRESS_EMAIL=true mocha --exit --bail --require __tests__/api/fixtures.js __tests__/api/userImporter.test.js",
+    "test:xyz": "NODE_ENV=test SUPPRESS_EMAIL=true mocha --exit --bail --require __tests__/api/fixtures.js __tests__/api/userImporter.test.js",
+
+`docker compose exec --workdir /app/packages/server app yarn test:xyz`
