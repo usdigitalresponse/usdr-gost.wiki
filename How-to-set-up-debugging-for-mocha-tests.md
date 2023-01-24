@@ -1,6 +1,6 @@
 _Notes_
 * Dependent on this code: `https://github.com/usdigitalresponse/usdr-gost/pull/854`
-* Does not work in Docker environment yet.
+* May not work in Docker environment yet.
 
 Instructions
 * Install the Mocha Test Explorer extension in VSCode
