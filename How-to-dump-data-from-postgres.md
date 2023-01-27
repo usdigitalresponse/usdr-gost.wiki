@@ -1,4 +1,9 @@
-_**... in progress ...**_
+Instead, you might be able to connect to the db in Render (just be careful what you do with it):
+
+https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-connect-from-your-local-app-server-to-a-remote-db
+
+***
+... in progress ...
 
 * Get URL from Render site.
 * Example for one table (grants)
