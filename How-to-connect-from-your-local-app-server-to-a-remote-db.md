@@ -6,4 +6,4 @@ In packages/server/.env, replace and add ssl parameter:
 
 * `POSTGRES_URL=postgres://gost_grants_tools_staging_db_user:<...>/gost_grants_tools_staging_db?ssl=true`
 
-Restart your app server. You may need to logout (how?) and log in again.
+Restart your app server. You may need to get a new login link and log in again.
