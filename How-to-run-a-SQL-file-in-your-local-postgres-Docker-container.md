@@ -6,11 +6,11 @@ Create the file (e.g., `/tmp/something.sql`) outside of Docker.
 
 `$ docker compose exec postgres bash`
 
-`export PGPASSWORD=password123 ; psql -U postgres usdr_grants --file /tmp/something.sql`
+`I have no name!@postgres:/$ export PGPASSWORD=password123 ; psql -U postgres usdr_grants --file /tmp/something.sql`
 
 To edit the file, open another terminal.
 
 `$ docker compose exec postgres bash`
 
-`nano /tmp.something.sql`
+`I have no name!@postgres:/$ nano /tmp.something.sql`
 
