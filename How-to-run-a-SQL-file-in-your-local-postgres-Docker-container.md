@@ -1,10 +1,16 @@
 _Not fully verified yet_
 
-Assuming the sql file in your current directory was called something like `something.sql`:
+Create the file (e.g., `/tmp/something.sql`) outside of Docker.
 
 `$ docker compose cp ./something.sql postgres:/tmp/something.sql`
 
 `$ docker compose exec postgres bash`
 
-`$ export PGPASSWORD=password123 ; psql -U postgres usdr_grants --file /tmp/something.sql`
+`export PGPASSWORD=password123 ; psql -U postgres usdr_grants --file /tmp/something.sql`
+
+Open another terminal.
+
+`$ docker compose exec postgres bash`
+
+`nano /tmp.something.sql`
 
