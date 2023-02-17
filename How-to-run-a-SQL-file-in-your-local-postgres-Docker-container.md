@@ -1,5 +1,3 @@
-_Not fully verified yet_
-
 Create the file (e.g., `/tmp/something.sql`) outside of Docker.
 
 `$ docker compose cp ./something.sql postgres:/tmp/something.sql`
