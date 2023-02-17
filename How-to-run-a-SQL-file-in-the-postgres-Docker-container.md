@@ -1,6 +1,8 @@
+_Not fully verified yet_
+
 Assuming the sql file in your current directory was called something like `something.sql`:
 
-`$ docker compose cp ./something.sql /tmp/something.sql`
+`$ docker compose cp ./something.sql postgres:/tmp/something.sql`
 
 This copies the local `something.sql` file to `/tmp/something.sql`
 
