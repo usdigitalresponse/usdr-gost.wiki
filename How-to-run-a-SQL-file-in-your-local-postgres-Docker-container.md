@@ -8,11 +8,5 @@ Create the file (e.g., `/tmp/something.sql`) outside of Docker.
 
 `I have no name!@postgres:/$ export PGPASSWORD=password123 ; psql -U postgres usdr_grants --file /tmp/something.sql`
 
-To edit the file, open another terminal.
-
-`$ docker compose exec postgres bash`
-
-_Need to find an editor in this container. No vim or nano._
-
-`I have no name!@postgres:/$ <what editor exists here?> /tmp.something.sql`
+To edit, do the editing outside of Docker and run `docker compose cp ...` again.
 
