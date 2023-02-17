@@ -6,7 +6,5 @@ Assuming the sql file in your current directory was called something like `somet
 
 `$ docker compose exec postgres bash`
 
-`$ chmod a+x /tmp/something.sql`
-
 `$ export PGPASSWORD=password123 ; psql -u postgres usdr_grants --file /tmp/something.sql`
 
