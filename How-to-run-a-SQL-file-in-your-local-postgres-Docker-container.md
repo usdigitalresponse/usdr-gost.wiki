@@ -4,10 +4,9 @@ Assuming the sql file in your current directory was called something like `somet
 
 `$ docker compose cp ./something.sql postgres:/tmp/something.sql`
 
-`$ docker compose exec postgres chmod a+x /tmp/something.sql`
+`$ docker compose exec bash`
 
-This copies the local `something.sql` file to `/tmp/something.sql`
+`$ chmod a+x /tmp/something.sql`
 
-`$ docker compose exec postgres -U postgres usdr_grants --file /tmp/something.sql`
+`$ postgres -u postgres usdr_grants --file /tmp/something.sql`
 
-will run the file living in the container at `/tmp/something.sql`
