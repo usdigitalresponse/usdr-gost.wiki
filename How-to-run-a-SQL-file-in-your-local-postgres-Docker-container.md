@@ -8,5 +8,5 @@ Assuming the sql file in your current directory was called something like `somet
 
 `$ chmod a+x /tmp/something.sql`
 
-`$ postgres -u postgres usdr_grants --file /tmp/something.sql`
+`$ export PGPASSWORD=password123 ; psql -u postgres usdr_grants --file /tmp/something.sql`
 
