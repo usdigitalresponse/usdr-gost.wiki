@@ -26,7 +26,7 @@ Run test suites:
 Add yourself as a user
 * Run bash in Docker container
     * `docker compose exec postgres bash`
-    * `export PGPASSWORD=password123`
+    * `export PGPASSWORD=<ask_someone_for_the_password>`
     * `psql -U postgres`
         * `\c usdr_grants;`
         * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
