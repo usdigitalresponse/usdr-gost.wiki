@@ -12,5 +12,7 @@ To edit the file, open another terminal.
 
 `$ docker compose exec postgres bash`
 
+_Need to find an editor in this container. No vim or nano._
+
 `I have no name!@postgres:/$ <what editor exists here?> /tmp.something.sql`
 
