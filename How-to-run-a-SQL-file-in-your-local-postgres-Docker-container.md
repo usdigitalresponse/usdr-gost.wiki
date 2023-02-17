@@ -8,7 +8,7 @@ Create the file (e.g., `/tmp/something.sql`) outside of Docker.
 
 `export PGPASSWORD=password123 ; psql -U postgres usdr_grants --file /tmp/something.sql`
 
-Open another terminal.
+To edit the file, open another terminal.
 
 `$ docker compose exec postgres bash`
 
