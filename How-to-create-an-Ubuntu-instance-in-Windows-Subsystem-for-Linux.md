@@ -1,4 +1,3 @@
-Create a Windows Subsystem for Linux instance of Ubuntu:
 * [Enable WSL](https://answers.microsoft.com/en-us/insider/forum/all/how-to-enable-the-windows-subsystem-for-linux/16e8f2e8-4a6a-4325-a89a-fd28c7841775) (up to: 'Press Windows key + X')
 * Microsoft Store App
 * Search for Ubuntu
