@@ -5,7 +5,7 @@
 * Install and open. _You may have to install kernel updates and [allow Powershell scripts to run](https:/go.microsoft.com/fwlink/?LinkID=135170)._
     - Powershell as Administrator
     - `Set-ExecutionPolicy ByPass -scope LocalMachine` 
-* When the text-input screen comes up, use tab and enter to navigate, not mouse-clicks.
+* When the text-input screen comes up, use tab and enter to navigate, **not** mouse-clicks.
     * ![image](https://user-images.githubusercontent.com/3921494/183302529-e7524548-faae-4fe8-aec7-d9b3ffc1b088.png)
 * Create a password in a password manager, e.g., [1Password](https://1password.com/)
 * Take defaults (you will have to manually enter your password)
