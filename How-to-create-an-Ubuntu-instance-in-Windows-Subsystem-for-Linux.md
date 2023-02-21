@@ -1,4 +1,3 @@
-***
 Create a Windows Subsystem for Linux instance of Ubuntu:
 * [Microsoft Store App](https://aka.ms/wslstore)
 * Search for Ubuntu
