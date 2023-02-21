@@ -1,5 +1,5 @@
 Requires: *Some Linux command line knowledge*  
-Takes: *A few hours depending on your machine and network connection (more if you hit errors)*
+Takes: *A few hours depending on your machine and network connection (more if you hit errors). Requires multiple reboots.*
 
 [Install Windows Subsystem for Linux](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-create-an-Ubuntu-instance-in-Windows-Subsystem-for-Linux)  
 
