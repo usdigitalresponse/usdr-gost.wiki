@@ -12,3 +12,4 @@
 * [Make copy/paste easier](https://codetryout.com/wsl-enable-ctrl-c-and-v/)
     * Set in Defaults as well as Properties
     * *You may still need to use shift-insert to paste password prompts.*
+* `PS C:\Users\chris> wsl --set-version Ubuntu 2`
