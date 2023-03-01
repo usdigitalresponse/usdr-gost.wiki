@@ -8,6 +8,7 @@ Install Docker Desktop for Windows
     * *Might want to read the system requirements* 
 * Take defaults
 * Run Docker Desktop and accept license.
+* Let it start.
   
 Verify in Ubuntu terminal:  
 * `$ docker --version`
