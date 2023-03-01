@@ -14,10 +14,12 @@ Verify in Ubuntu terminal:
 * `$ docker --version`
 * `Docker version 20.10.17, build 100c701` 
 
+Run `git clone` as described in [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
+
 Install (and run) Visual Studio Code:
 * https://code.visualstudio.com/docs/remote/wsl
 
-Run `git clone` and setting up .env files as described in [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
+Run the rest of the steps in [platform-independent steps](https://github.com/usdigitalresponse/usdr-gost/wiki/Platform-independent-install-instructions).
 
 ### Notes
 * After rebooting, you might have to run the Docker Desktop to start the Docker daemon (or add it to your startup as described [here](https://support.microsoft.com/en-us/windows/add-an-app-to-run-automatically-at-startup-in-windows-10-150da165-dcd9-7230-517b-cf3c295d89dd)).
