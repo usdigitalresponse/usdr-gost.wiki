@@ -16,7 +16,8 @@ Edit .env file(s) as described in the [Docker README.md](https://github.com/usdi
     * `NODEMAILER_EMAIL_PW=<your app password>`
 
 Follow instructions in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md) in the __Setup__ and __Seed__ sections
-* Run `docker compose exec app yarn setup` after `docker compose up -d` 
+* After `docker compose up -d` ...
+* Run `docker compose exec app yarn setup` 
 
 Run test suites:
 * `docker compose exec app yarn test`
