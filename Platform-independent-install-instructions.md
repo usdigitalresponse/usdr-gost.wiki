@@ -35,7 +35,7 @@ Add yourself as a user
 Verify that you can get to the login page and login
 * http://localhost:8080
 
-Setup [nvm and yarn](https://github.com/usdigitalresponse/usdr-gost/)
+Setup [nvm and yarn](https://github.com/usdigitalresponse/usdr-gost/#setup)
 
 Recommended but not required:
 * [Load grants from grants.gov](https://github.com/usdigitalresponse/usdr-gost/wiki/How-to-force-grant-scraper-to-run)
