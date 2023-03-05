@@ -26,9 +26,9 @@ Add yourself as a user
 * Run bash in Docker container
     * `docker compose exec postgres bash`
     * `export PGPASSWORD=<ask_someone_for_the_password>`
-    * `psql -U postgres`
-        * `\c usdr_grants;`
-        * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here' , 'your name here', 1, 0, 1);`
+    * `psql -h postgres -p 5432 -d usdr_grants -U postgres`
+        * Substitute your email and name into this SQL command (inside the single quotes):
+        * `insert into users (email, name, role_id, agency_id, tenant_id) values ('your.email.here', 'your name here', 1, 0, 1);`
         * `\q`
     * `exit`
 
