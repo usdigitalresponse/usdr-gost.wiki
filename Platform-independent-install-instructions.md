@@ -25,7 +25,7 @@ Run test suites:
 Add yourself as a user
 * Run bash in Docker container
     * `docker compose exec postgres bash`
-    * `export PGPASSWORD=<ask_someone_for_the_password>`
+    * `export PGPASSWORD=`<ask_someone_for_the_password>
     * `psql -h postgres -p 5432 -d usdr_grants -U postgres`
         * Substitute your email and name into this SQL command (inside the single quotes).
         * Paste it after the pqsl prompt.
