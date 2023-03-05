@@ -9,7 +9,7 @@ Set up .env files:
 * `cp packages/server/.env.example packages/server/.env`
 * `cp packages/client/.env.example packages/client/.env`
 
-Edit .env file(s) as described in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md)  
+Edit .env file(s) as described in the [Docker README.md](https://github.com/usdigitalresponse/usdr-gost/blob/_staging/docker/README.md), e.g.:  
 * Remove any comment lines (starting with #)
 * Set NODEMAILER* variables in `server/.env`, e.g.,
     * `NODEMAILER_EMAIL=chrixkeith@gmail.com`
