@@ -10,7 +10,7 @@ Install Docker Desktop for Windows
 * Run Docker Desktop and accept license.
 * Let it start.
   
-Verify in Ubuntu terminal:  
+Verify in (restarted) Ubuntu terminal:  
 * `$ docker --version`
 * `Docker version 20.10.17, build 100c701` 
 
