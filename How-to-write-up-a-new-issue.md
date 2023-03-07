@@ -4,6 +4,8 @@ Label the issue with either "ID Tool" or "arpa quarterly reporter":
 
 ![image](https://user-images.githubusercontent.com/3921494/223550270-94ffe930-7115-49a1-bc4c-40080c5e4336.png)
 
+Add other labels as appropriate.
+
 Add discussion of implementation details with enough detail so that anyone (theoretically) can work on the issue.
 
 Example: https://github.com/usdigitalresponse/usdr-gost/issues/940
