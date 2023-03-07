@@ -2,7 +2,7 @@
 * Microsoft Store App
 * Search for Ubuntu
 * ![image](https://user-images.githubusercontent.com/3921494/183301310-c5f0fb22-cd4d-4ffb-9b37-f0079d2e2fd9.png)
-* Install and open. _You may have to install kernel updates and allow Powershell scripts to run._
+* Install and open. _You may have to [install kernel updates](https://aka.ms/wsl2kernel) and allow Powershell scripts to run._
     - Powershell as Administrator
     - `Set-ExecutionPolicy ByPass -scope LocalMachine` 
 * If the text-input screen comes up, use tab and enter to navigate, **not** mouse-clicks.
