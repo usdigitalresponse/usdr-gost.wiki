@@ -8,4 +8,6 @@ Add other labels as appropriate.
 
 Add discussion of implementation details with enough detail so that anyone (theoretically) can work on the issue.
 
-Example: https://github.com/usdigitalresponse/usdr-gost/issues/940
+Save the issue.
+
+_Example:_ https://github.com/usdigitalresponse/usdr-gost/issues/940
