@@ -1,4 +1,4 @@
-Create a Definition Of Done (DOD) that will be used to define the intended functionality or result. This can be then be verified manually or (one hopes) by an automated test.
+Create a Definition Of Done (DOD) that will be used to define the intended functionality or result. This can be then be verified manually or (preferably) by an automated test.
 
 Label the issue with either "ID Tool" or "arpa quarterly reporter":
 
