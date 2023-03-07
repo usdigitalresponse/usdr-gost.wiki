@@ -1,6 +1,6 @@
 Create a Definition Of Done (DOD) that will be used to define the intended functionality or result. This can be then be verified either manually or by an automated test.
 
-Tag the issue with either "ID Tool" or "arpa quarterly reporter":
+Label the issue with either "ID Tool" or "arpa quarterly reporter":
 
 ![image](https://user-images.githubusercontent.com/3921494/223550270-94ffe930-7115-49a1-bc4c-40080c5e4336.png)
 
