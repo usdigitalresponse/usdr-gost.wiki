@@ -1,6 +1,6 @@
 * [Enable WSL](https://answers.microsoft.com/en-us/insider/forum/all/how-to-enable-the-windows-subsystem-for-linux/16e8f2e8-4a6a-4325-a89a-fd28c7841775) (up to but not including: 'Press Windows key + X')
 * Go to the Microsoft Store app and search for Ubuntu:
-* ![image](https://user-images.githubusercontent.com/3921494/183301310-c5f0fb22-cd4d-4ffb-9b37-f0079d2e2fd9.png)
+![Ubuntu in the Microsoft Store](https://user-images.githubusercontent.com/3921494/183301310-c5f0fb22-cd4d-4ffb-9b37-f0079d2e2fd9.png)
 * Install and open. _You may have to [install kernel updates](https://aka.ms/wsl2kernel) and allow Powershell scripts to run._
     - Powershell as Administrator
     - `Set-ExecutionPolicy ByPass -scope LocalMachine`
